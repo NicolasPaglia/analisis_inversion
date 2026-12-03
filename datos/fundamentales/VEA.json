@@ -10,7 +10,7 @@
   "exchange": "PCX"
  },
  "valuacion": {
-  "pe": 15.347746,
+  "pe": 15.428348,
   "forward_pe": null,
   "pb": null,
   "peg": null,
@@ -31,8 +31,8 @@
   "enterprise_value": null
  },
  "precio": {
-  "actual": 68.09239959716797,
-  "low_52w": 61.5,
+  "actual": 68.44999694824219,
+  "low_52w": 61.67,
   "high_52w": 74.04,
   "beta": null
  },
@@ -40,5 +40,5 @@
   "earnings_date": null,
   "ex_div_date": null
  },
- "obtenido": "2026-12-02"
+ "obtenido": "2026-12-03"
 }
