@@ -28,7 +28,7 @@
  },
  "tamano": {
   "market_cap": 950898304.0,
-  "enterprise_value": 1028916969472.0
+  "enterprise_value": 1028942069760.0
  },
  "precio": {
   "actual": 11.24,
@@ -40,5 +40,5 @@
   "earnings_date": "2027-02-03",
   "ex_div_date": "2026-11-02"
  },
- "obtenido": "2026-12-03"
+ "obtenido": "2026-12-04"
 }

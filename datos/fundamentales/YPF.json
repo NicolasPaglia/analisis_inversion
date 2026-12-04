@@ -28,17 +28,17 @@
  },
  "tamano": {
   "market_cap": 12774799360.0,
-  "enterprise_value": 11562543742976.0
+  "enterprise_value": 11561898868736.0
  },
  "precio": {
   "actual": 32.48,
   "low_52w": 30.7,
   "high_52w": 57.87,
-  "beta": -0.099
+  "beta": -0.033
  },
  "proximos": {
   "earnings_date": "2027-02-11",
   "ex_div_date": "2019-07-09"
  },
- "obtenido": "2026-12-03"
+ "obtenido": "2026-12-04"
 }

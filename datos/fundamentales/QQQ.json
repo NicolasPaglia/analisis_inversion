@@ -10,7 +10,7 @@
   "exchange": "NGM"
  },
  "valuacion": {
-  "pe": 27.686392,
+  "pe": 25.245773,
   "forward_pe": null,
   "pb": 1.8787279,
   "peg": null,
@@ -40,5 +40,5 @@
   "earnings_date": null,
   "ex_div_date": null
  },
- "obtenido": "2026-12-03"
+ "obtenido": "2026-12-04"
 }

@@ -13,8 +13,8 @@
   "pe": 466.76923,
   "forward_pe": 196.7192,
   "pb": 18.804676,
-  "peg": 40.78,
-  "ev_ebitda": 161.312
+  "peg": 41.85,
+  "ev_ebitda": 161.378
  },
  "rentabilidad": {
   "roe": 0.03844,
@@ -28,17 +28,17 @@
  },
  "tamano": {
   "market_cap": 1678973468672.0,
-  "enterprise_value": 1649899470848.0
+  "enterprise_value": 1650571476992.0
  },
  "precio": {
   "actual": 424.76,
   "low_52w": 297.38,
   "high_52w": 498.83,
-  "beta": 1.743
+  "beta": 1.713
  },
  "proximos": {
   "earnings_date": "2027-01-27",
   "ex_div_date": null
  },
- "obtenido": "2026-12-03"
+ "obtenido": "2026-12-04"
 }
