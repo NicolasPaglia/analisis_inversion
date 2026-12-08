@@ -10,11 +10,11 @@
   "exchange": "BUE"
  },
  "valuacion": {
-  "pe": 5.8492665,
-  "forward_pe": 75.97222,
-  "pb": 0.9024592,
+  "pe": 5.7209463,
+  "forward_pe": 74.30556,
+  "pb": 0.8826612,
   "peg": 0.04,
-  "ev_ebitda": 3.145
+  "ev_ebitda": 3.062
  },
  "rentabilidad": {
   "roe": 0.13196,
@@ -27,11 +27,11 @@
   "payout_ratio": 0.97019994
  },
  "tamano": {
-  "market_cap": 1201687756800.0,
-  "enterprise_value": 920578818048.0
+  "market_cap": 1175325376512.0,
+  "enterprise_value": 896413204480.0
  },
  "precio": {
-  "actual": 2735.0,
+  "actual": 2675.0,
   "low_52w": 2266.0,
   "high_52w": 5235.0,
   "beta": 0.112
@@ -40,5 +40,5 @@
   "earnings_date": null,
   "ex_div_date": "2026-08-12"
  },
- "obtenido": "2026-12-05"
+ "obtenido": "2026-12-08"
 }
