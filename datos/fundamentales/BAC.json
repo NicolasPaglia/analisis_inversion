@@ -13,7 +13,7 @@
   "pe": 11.107399,
   "forward_pe": 8.998436,
   "pb": 1.1855814,
-  "peg": 2.44,
+  "peg": 2.41,
   "ev_ebitda": null
  },
  "rentabilidad": {
@@ -23,7 +23,7 @@
   "margen_neto": 0.28064
  },
  "dividendos": {
-  "dividend_yield": 0.024786325,
+  "dividend_yield": 0.024924794,
   "payout_ratio": 0.2762
  },
  "tamano": {
@@ -32,7 +32,7 @@
  },
  "precio": {
   "actual": 46.54,
-  "low_52w": 46.12,
+  "low_52w": 45.96,
   "high_52w": 65.23,
   "beta": 1.187
  },
@@ -40,5 +40,5 @@
   "earnings_date": "2027-01-15",
   "ex_div_date": "2026-12-04"
  },
- "obtenido": "2026-12-08"
+ "obtenido": "2026-12-09"
 }

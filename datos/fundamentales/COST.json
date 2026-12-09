@@ -10,11 +10,11 @@
   "exchange": "NMS"
  },
  "valuacion": {
-  "pe": 52.828995,
-  "forward_pe": 43.768356,
-  "pb": 13.578263,
-  "peg": 4.06,
-  "ev_ebitda": 33.477
+  "pe": 51.781593,
+  "forward_pe": 43.330406,
+  "pb": 13.443686,
+  "peg": 4.1,
+  "ev_ebitda": 33.138
  },
  "rentabilidad": {
   "roe": 0.28402,
@@ -23,15 +23,15 @@
   "margen_neto": 0.03043
  },
  "dividendos": {
-  "dividend_yield": 0.005013393,
+  "dividend_yield": 0.00505138,
   "payout_ratio": 0.2669
  },
  "tamano": {
-  "market_cap": 485993250816.0,
-  "enterprise_value": 474873266176.0
+  "market_cap": 481176420352.0,
+  "enterprise_value": 470056435712.0
  },
  "precio": {
-  "actual": 1096.73,
+  "actual": 1085.86,
   "low_52w": 844.06,
   "high_52w": 1123.67,
   "beta": 0.823
@@ -40,5 +40,5 @@
   "earnings_date": "2026-12-10",
   "ex_div_date": "2026-11-24"
  },
- "obtenido": "2026-12-08"
+ "obtenido": "2026-12-09"
 }
