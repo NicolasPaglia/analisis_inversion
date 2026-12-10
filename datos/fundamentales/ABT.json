@@ -10,11 +10,11 @@
   "exchange": "NYQ"
  },
  "valuacion": {
-  "pe": 39.730625,
-  "forward_pe": 18.15591,
-  "pb": 3.654538,
-  "peg": 16.6,
-  "ev_ebitda": 18.696
+  "pe": 40.106873,
+  "forward_pe": 17.719172,
+  "pb": 3.5666282,
+  "peg": 17.02,
+  "ev_ebitda": 18.304
  },
  "rentabilidad": {
   "roe": 0.09137999,
@@ -23,15 +23,15 @@
   "margen_neto": 0.09747
  },
  "dividendos": {
-  "dividend_yield": 0.02366864,
+  "dividend_yield": 0.023404848,
   "payout_ratio": 0.9254
  },
  "tamano": {
-  "market_cap": 186478149632.0,
-  "enterprise_value": 214214148096.0
+  "market_cap": 181992423424.0,
+  "enterprise_value": 209728421888.0
  },
  "precio": {
-  "actual": 107.67,
+  "actual": 105.08,
   "low_52w": 81.97,
   "high_52w": 129.64,
   "beta": 0.53
@@ -40,5 +40,5 @@
   "earnings_date": "2027-01-28",
   "ex_div_date": "2026-10-15"
  },
- "obtenido": "2026-12-09"
+ "obtenido": "2026-12-10"
 }
