@@ -10,9 +10,9 @@
   "exchange": "NGM"
  },
  "valuacion": {
-  "pe": 24.05928,
+  "pe": 23.76031,
   "forward_pe": null,
-  "pb": 1.790432,
+  "pb": 1.7681832,
   "peg": null,
   "ev_ebitda": null
  },
@@ -23,7 +23,7 @@
   "margen_neto": null
  },
  "dividendos": {
-  "dividend_yield": 0.0027979766,
+  "dividend_yield": 0.0028015196,
   "payout_ratio": null
  },
  "tamano": {
@@ -31,7 +31,7 @@
   "enterprise_value": null
  },
  "precio": {
-  "actual": 640.5700073242188,
+  "actual": 632.6099853515625,
   "low_52w": 555.6,
   "high_52w": 762.86,
   "beta": null
@@ -40,5 +40,5 @@
   "earnings_date": null,
   "ex_div_date": null
  },
- "obtenido": "2026-12-12"
+ "obtenido": "2026-12-15"
 }
