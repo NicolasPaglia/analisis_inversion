@@ -2,43 +2,43 @@
  "ticker": "IRS",
  "yf_symbol": "IRS",
  "meta": {
-  "nombre": "IRSA Inversiones y Representaciones Sociedad Anónima",
-  "sector": "Real Estate",
-  "industria": "Real Estate Services",
-  "pais": "Argentina",
+  "nombre": null,
+  "sector": null,
+  "industria": null,
+  "pais": null,
   "moneda": "USD",
   "exchange": "NYQ"
  },
  "valuacion": {
-  "pe": 6.9360466,
-  "forward_pe": 46.061775,
-  "pb": 0.63452387,
-  "peg": 0.19,
-  "ev_ebitda": 3.173
+  "pe": null,
+  "forward_pe": null,
+  "pb": null,
+  "peg": null,
+  "ev_ebitda": null
  },
  "rentabilidad": {
-  "roe": 0.08771,
-  "roa": 0.044359997,
-  "margen_operativo": 0.43899,
-  "margen_neto": 0.24902001
+  "roe": null,
+  "roa": null,
+  "margen_operativo": null,
+  "margen_neto": null
  },
  "dividendos": {
-  "dividend_yield": 0.0,
-  "payout_ratio": 0.6895
+  "dividend_yield": null,
+  "payout_ratio": null
  },
  "tamano": {
-  "market_cap": 1009272000.0,
-  "enterprise_value": 1028969660416.0
+  "market_cap": 989814138.3,
+  "enterprise_value": null
  },
  "precio": {
-  "actual": 11.93,
-  "low_52w": 10.49,
-  "high_52w": 19.14,
-  "beta": 0.149
+  "actual": 11.7,
+  "low_52w": 10.489999771118164,
+  "high_52w": 19.139999389648438,
+  "beta": null
  },
  "proximos": {
-  "earnings_date": "2027-02-03",
-  "ex_div_date": "2026-11-02"
+  "earnings_date": null,
+  "ex_div_date": null
  },
- "obtenido": "2026-12-15"
+ "obtenido": "2026-12-16"
 }

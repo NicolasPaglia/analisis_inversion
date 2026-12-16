@@ -2,43 +2,43 @@
  "ticker": "VALE",
  "yf_symbol": "VALE",
  "meta": {
-  "nombre": "Vale S.A.",
-  "sector": "Basic Materials",
-  "industria": "Other Industrial Metals & Mining",
-  "pais": "Brazil",
+  "nombre": null,
+  "sector": null,
+  "industria": null,
+  "pais": null,
   "moneda": "USD",
   "exchange": "NYQ"
  },
  "valuacion": {
-  "pe": 60.09375,
-  "forward_pe": 5.794088,
-  "pb": 1.0560868,
-  "peg": 2.93,
-  "ev_ebitda": 1.849
+  "pe": null,
+  "forward_pe": null,
+  "pb": null,
+  "peg": null,
+  "ev_ebitda": null
  },
  "rentabilidad": {
-  "roe": 0.00262,
-  "roa": 0.06973,
-  "margen_operativo": 0.24377,
-  "margen_neto": 0.010140001
+  "roe": null,
+  "roa": null,
+  "margen_operativo": null,
+  "margen_neto": null
  },
  "dividendos": {
-  "dividend_yield": 0.5865204,
-  "payout_ratio": 5.2696004
+  "dividend_yield": null,
+  "payout_ratio": null
  },
  "tamano": {
-  "market_cap": 40919166976.0,
-  "enterprise_value": 129543651328.0
+  "market_cap": 40472313024.75,
+  "enterprise_value": null
  },
  "precio": {
-  "actual": 9.615,
-  "low_52w": 9.26,
-  "high_52w": 17.94,
-  "beta": 0.739
+  "actual": 9.51,
+  "low_52w": 9.260000228881836,
+  "high_52w": 17.940000534057617,
+  "beta": null
  },
  "proximos": {
-  "earnings_date": "2027-02-11",
-  "ex_div_date": "2026-08-13"
+  "earnings_date": null,
+  "ex_div_date": null
  },
- "obtenido": "2026-12-15"
+ "obtenido": "2026-12-16"
 }

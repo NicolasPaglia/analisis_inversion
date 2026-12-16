@@ -2,43 +2,43 @@
  "ticker": "ALUA",
  "yf_symbol": "ALUA.BA",
  "meta": {
-  "nombre": "Aluar Aluminio Argentino S.A.I.C.",
-  "sector": "Basic Materials",
-  "industria": "Aluminum",
-  "pais": "Argentina",
+  "nombre": null,
+  "sector": null,
+  "industria": null,
+  "pais": null,
   "moneda": "ARS",
   "exchange": "BUE"
  },
  "valuacion": {
-  "pe": 5.9949846,
-  "forward_pe": 34.15058,
-  "pb": 0.9644332,
-  "peg": 0.07,
-  "ev_ebitda": 3.574
+  "pe": null,
+  "forward_pe": null,
+  "pb": null,
+  "peg": null,
+  "ev_ebitda": null
  },
  "rentabilidad": {
-  "roe": 0.19556999,
-  "roa": 0.11545,
-  "margen_operativo": 0.21500999,
-  "margen_neto": 0.13972001
+  "roe": null,
+  "roa": null,
+  "margen_operativo": null,
+  "margen_neto": null
  },
  "dividendos": {
-  "dividend_yield": 0.003431884,
-  "payout_ratio": 0.0199
+  "dividend_yield": null,
+  "payout_ratio": null
  },
  "tamano": {
-  "market_cap": 2476599934976.0,
-  "enterprise_value": 2663519354880.0
+  "market_cap": 2599800000000.0,
+  "enterprise_value": null
  },
  "precio": {
-  "actual": 884.5,
+  "actual": 928.5,
   "low_52w": 703.0,
   "high_52w": 1105.0,
-  "beta": -0.079
+  "beta": null
  },
  "proximos": {
   "earnings_date": null,
-  "ex_div_date": "2026-01-02"
+  "ex_div_date": null
  },
- "obtenido": "2026-12-15"
+ "obtenido": "2026-12-16"
 }

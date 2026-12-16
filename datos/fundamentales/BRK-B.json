@@ -2,43 +2,43 @@
  "ticker": "BRK-B",
  "yf_symbol": "BRK-B",
  "meta": {
-  "nombre": "Berkshire Hathaway Inc.",
-  "sector": "Financial Services",
-  "industria": "Insurance - Diversified",
-  "pais": "United States",
+  "nombre": null,
+  "sector": null,
+  "industria": null,
+  "pais": null,
   "moneda": "USD",
   "exchange": "NYQ"
  },
  "valuacion": {
-  "pe": 15.52477,
-  "forward_pe": 24.311226,
-  "pb": 0.0010340913,
-  "peg": 1.29,
-  "ev_ebitda": -2.04
+  "pe": null,
+  "forward_pe": null,
+  "pb": null,
+  "peg": null,
+  "ev_ebitda": null
  },
  "rentabilidad": {
-  "roe": 0.10574,
-  "roa": 0.05197,
-  "margen_operativo": 0.26602,
-  "margen_neto": 0.19497
+  "roe": null,
+  "roa": null,
+  "margen_operativo": null,
+  "margen_neto": null
  },
  "dividendos": {
-  "dividend_yield": 0.0,
-  "payout_ratio": 0.0
+  "dividend_yield": null,
+  "payout_ratio": null
  },
  "tamano": {
-  "market_cap": 1178470842368.0,
-  "enterprise_value": -243596886016.0
+  "market_cap": 1177514784890.25,
+  "enterprise_value": null
  },
  "precio": {
-  "actual": 554.7,
-  "low_52w": 464.01,
-  "high_52w": 596.92,
-  "beta": 0.549
+  "actual": 554.25,
+  "low_52w": 464.010009765625,
+  "high_52w": 596.9199829101562,
+  "beta": null
  },
  "proximos": {
-  "earnings_date": "2027-03-01",
+  "earnings_date": null,
   "ex_div_date": null
  },
- "obtenido": "2026-12-15"
+ "obtenido": "2026-12-16"
 }

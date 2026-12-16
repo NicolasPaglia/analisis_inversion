@@ -2,43 +2,43 @@
  "ticker": "GOOGL",
  "yf_symbol": "GOOGL",
  "meta": {
-  "nombre": "Alphabet Inc.",
-  "sector": "Communication Services",
-  "industria": "Internet Content & Information",
-  "pais": "United States",
+  "nombre": null,
+  "sector": null,
+  "industria": null,
+  "pais": null,
   "moneda": "USD",
   "exchange": "NMS"
  },
  "valuacion": {
-  "pe": 13.902345,
-  "forward_pe": 17.279587,
-  "pb": 4.9627166,
-  "peg": 0.47,
-  "ev_ebitda": 17.145
+  "pe": null,
+  "forward_pe": null,
+  "pb": null,
+  "peg": null,
+  "ev_ebitda": null
  },
  "rentabilidad": {
-  "roe": 0.44286,
-  "roa": 0.12743,
-  "margen_operativo": 0.33321,
-  "margen_neto": 0.50031
+  "roe": null,
+  "roa": null,
+  "margen_operativo": null,
+  "margen_neto": null
  },
  "dividendos": {
-  "dividend_yield": 0.0032259275,
-  "payout_ratio": 0.044899996
+  "dividend_yield": null,
+  "payout_ratio": null
  },
  "tamano": {
-  "market_cap": 3273030107136.0,
-  "enterprise_value": 3180713476096.0
+  "market_cap": 3228035580000.0,
+  "enterprise_value": null
  },
  "precio": {
-  "actual": 266.2299,
-  "low_52w": 262.07,
-  "high_52w": 408.61,
-  "beta": 1.197
+  "actual": 262.57,
+  "low_52w": 262.07000732421875,
+  "high_52w": 408.6099853515625,
+  "beta": null
  },
  "proximos": {
-  "earnings_date": "2027-02-03",
-  "ex_div_date": "2026-12-07"
+  "earnings_date": null,
+  "ex_div_date": null
  },
- "obtenido": "2026-12-15"
+ "obtenido": "2026-12-16"
 }

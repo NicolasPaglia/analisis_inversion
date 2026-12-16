@@ -2,43 +2,43 @@
  "ticker": "CVX",
  "yf_symbol": "CVX",
  "meta": {
-  "nombre": "Chevron Corporation",
-  "sector": "Energy",
-  "industria": "Oil & Gas Integrated",
-  "pais": "United States",
+  "nombre": null,
+  "sector": null,
+  "industria": null,
+  "pais": null,
   "moneda": "USD",
   "exchange": "NYQ"
  },
  "valuacion": {
-  "pe": 14.225805,
-  "forward_pe": 11.719471,
-  "pb": 1.9483687,
-  "peg": 0.68,
-  "ev_ebitda": 7.067
+  "pe": null,
+  "forward_pe": null,
+  "pb": null,
+  "peg": null,
+  "ev_ebitda": null
  },
  "rentabilidad": {
-  "roe": 0.13853,
-  "roa": 0.0647,
-  "margen_operativo": 0.15043999,
-  "margen_neto": 0.11873999
+  "roe": null,
+  "roa": null,
+  "margen_operativo": null,
+  "margen_neto": null
  },
  "dividendos": {
-  "dividend_yield": 0.035808615,
-  "payout_ratio": 0.5176
+  "dividend_yield": null,
+  "payout_ratio": null
  },
  "tamano": {
-  "market_cap": 378621231104.0,
-  "enterprise_value": 410542833664.0
+  "market_cap": 373508980574.12,
+  "enterprise_value": null
  },
  "precio": {
-  "actual": 194.04,
-  "low_52w": 146.49,
-  "high_52w": 236.48,
-  "beta": 0.486
+  "actual": 191.42,
+  "low_52w": 147.0800018310547,
+  "high_52w": 236.47999572753906,
+  "beta": null
  },
  "proximos": {
-  "earnings_date": "2027-01-29",
-  "ex_div_date": "2026-11-18"
+  "earnings_date": null,
+  "ex_div_date": null
  },
- "obtenido": "2026-12-15"
+ "obtenido": "2026-12-16"
 }

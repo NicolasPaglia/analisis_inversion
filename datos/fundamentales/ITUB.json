@@ -2,43 +2,43 @@
  "ticker": "ITUB",
  "yf_symbol": "ITUB",
  "meta": {
-  "nombre": "Itaú Unibanco Holding S.A.",
-  "sector": "Financial Services",
-  "industria": "Banks - Regional",
-  "pais": "Brazil",
+  "nombre": null,
+  "sector": null,
+  "industria": null,
+  "pais": null,
   "moneda": "USD",
   "exchange": "NYQ"
  },
  "valuacion": {
-  "pe": 8.092592,
-  "forward_pe": 7.8632946,
-  "pb": 1.5839931,
-  "peg": 0.81,
+  "pe": null,
+  "forward_pe": null,
+  "pb": null,
+  "peg": null,
   "ev_ebitda": null
  },
  "rentabilidad": {
-  "roe": 0.20955,
-  "roa": 0.01545,
-  "margen_operativo": 0.36563998,
-  "margen_neto": 0.32458
+  "roe": null,
+  "roa": null,
+  "margen_operativo": null,
+  "margen_neto": null
  },
  "dividendos": {
-  "dividend_yield": 0.44840667,
-  "payout_ratio": 0.7075
+  "dividend_yield": null,
+  "payout_ratio": null
  },
  "tamano": {
-  "market_cap": 72249376768.0,
-  "enterprise_value": 653529120768.0
+  "market_cap": 71312507585.94,
+  "enterprise_value": null
  },
  "precio": {
-  "actual": 6.555,
-  "low_52w": 6.51,
-  "high_52w": 10.2,
-  "beta": 0.147
+  "actual": 6.47,
+  "low_52w": 6.46999979019165,
+  "high_52w": 10.199999809265137,
+  "beta": null
  },
  "proximos": {
-  "earnings_date": "2027-02-03",
-  "ex_div_date": "2027-01-05"
+  "earnings_date": null,
+  "ex_div_date": null
  },
- "obtenido": "2026-12-15"
+ "obtenido": "2026-12-16"
 }

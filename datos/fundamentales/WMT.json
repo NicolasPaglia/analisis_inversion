@@ -2,43 +2,43 @@
  "ticker": "WMT",
  "yf_symbol": "WMT",
  "meta": {
-  "nombre": "Walmart Inc.",
-  "sector": "Consumer Defensive",
-  "industria": "Discount Stores",
-  "pais": "United States",
+  "nombre": null,
+  "sector": null,
+  "industria": null,
+  "pais": null,
   "moneda": "USD",
   "exchange": "NMS"
  },
  "valuacion": {
-  "pe": 46.231937,
-  "forward_pe": 37.682693,
-  "pb": 9.611097,
-  "peg": 2.09,
-  "ev_ebitda": 22.819
+  "pe": null,
+  "forward_pe": null,
+  "pb": null,
+  "peg": null,
+  "ev_ebitda": null
  },
  "rentabilidad": {
-  "roe": 0.20552999,
-  "roa": 0.06321,
-  "margen_operativo": 0.04073,
-  "margen_neto": 0.02802
+  "roe": null,
+  "roa": null,
+  "margen_operativo": null,
+  "margen_neto": null
  },
  "dividendos": {
-  "dividend_yield": 0.007977162,
-  "payout_ratio": 0.3731
+  "dividend_yield": null,
+  "payout_ratio": null
  },
  "tamano": {
-  "market_cap": 962806743040.0,
-  "enterprise_value": 1046444441600.0
+  "market_cap": 953067036923.28,
+  "enterprise_value": null
  },
  "precio": {
-  "actual": 121.59,
-  "low_52w": 102.15,
-  "high_52w": 135.16,
-  "beta": 0.508
+  "actual": 120.36,
+  "low_52w": 102.1500015258789,
+  "high_52w": 135.16000366210938,
+  "beta": null
  },
  "proximos": {
-  "earnings_date": "2027-02-18",
-  "ex_div_date": "2026-12-11"
+  "earnings_date": null,
+  "ex_div_date": null
  },
- "obtenido": "2026-12-15"
+ "obtenido": "2026-12-16"
 }

@@ -2,43 +2,43 @@
  "ticker": "PG",
  "yf_symbol": "PG",
  "meta": {
-  "nombre": "The Procter & Gamble Company",
-  "sector": "Consumer Defensive",
-  "industria": "Household & Personal Products",
-  "pais": "United States",
+  "nombre": null,
+  "sector": null,
+  "industria": null,
+  "pais": null,
   "moneda": "USD",
   "exchange": "NYQ"
  },
  "valuacion": {
-  "pe": 25.962349,
-  "forward_pe": 23.170233,
-  "pb": 7.3517,
-  "peg": 6.58,
-  "ev_ebitda": 16.935
+  "pe": null,
+  "forward_pe": null,
+  "pb": null,
+  "peg": null,
+  "ev_ebitda": null
  },
  "rentabilidad": {
-  "roe": 0.29609,
-  "roa": 0.104890004,
-  "margen_operativo": 0.24885,
-  "margen_neto": 0.18229
+  "roe": null,
+  "roa": null,
+  "margen_operativo": null,
+  "margen_neto": null
  },
  "dividendos": {
-  "dividend_yield": 0.024843676,
-  "payout_ratio": 0.6462
+  "dividend_yield": null,
+  "payout_ratio": null
  },
  "tamano": {
-  "market_cap": 399562604544.0,
-  "enterprise_value": 424873492480.0
+  "market_cap": 398287855293.12,
+  "enterprise_value": null
  },
  "precio": {
-  "actual": 172.39,
-  "low_52w": 137.62,
-  "high_52w": 178.24,
-  "beta": 0.334
+  "actual": 171.84,
+  "low_52w": 137.6199951171875,
+  "high_52w": 178.24000549316406,
+  "beta": null
  },
  "proximos": {
-  "earnings_date": "2027-01-22",
-  "ex_div_date": "2026-10-23"
+  "earnings_date": null,
+  "ex_div_date": null
  },
- "obtenido": "2026-12-15"
+ "obtenido": "2026-12-16"
 }

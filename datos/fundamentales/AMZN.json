@@ -2,43 +2,43 @@
  "ticker": "AMZN",
  "yf_symbol": "AMZN",
  "meta": {
-  "nombre": "Amazon.com, Inc.",
-  "sector": "Consumer Cyclical",
-  "industria": "Internet Retail",
-  "pais": "United States",
+  "nombre": null,
+  "sector": null,
+  "industria": null,
+  "pais": null,
   "moneda": "USD",
   "exchange": "NMS"
  },
  "valuacion": {
-  "pe": 20.274464,
-  "forward_pe": 23.31368,
-  "pb": 4.4901953,
-  "peg": 0.55,
-  "ev_ebitda": 15.945
+  "pe": null,
+  "forward_pe": null,
+  "pb": null,
+  "peg": null,
+  "ev_ebitda": null
  },
  "rentabilidad": {
-  "roe": 0.27416,
-  "roa": 0.06618,
-  "margen_operativo": 0.13087,
-  "margen_neto": 0.16900998
+  "roe": null,
+  "roa": null,
+  "margen_operativo": null,
+  "margen_neto": null
  },
  "dividendos": {
-  "dividend_yield": 0.0,
-  "payout_ratio": 0.0
+  "dividend_yield": null,
+  "payout_ratio": null
  },
  "tamano": {
-  "market_cap": 2755728244736.0,
-  "enterprise_value": 2929366663168.0
+  "market_cap": 2712692006826.22,
+  "enterprise_value": null
  },
  "precio": {
-  "actual": 254.85,
+  "actual": 250.87,
   "low_52w": 196.0,
-  "high_52w": 287.2,
-  "beta": 1.46
+  "high_52w": 287.20001220703125,
+  "beta": null
  },
  "proximos": {
-  "earnings_date": "2027-02-04",
+  "earnings_date": null,
   "ex_div_date": null
  },
- "obtenido": "2026-12-15"
+ "obtenido": "2026-12-16"
 }

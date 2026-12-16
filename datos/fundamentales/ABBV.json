@@ -2,43 +2,43 @@
  "ticker": "ABBV",
  "yf_symbol": "ABBV",
  "meta": {
-  "nombre": "AbbVie Inc.",
-  "sector": "Healthcare",
-  "industria": "Drug Manufacturers - General",
-  "pais": "United States",
+  "nombre": null,
+  "sector": null,
+  "industria": null,
+  "pais": null,
   "moneda": "USD",
   "exchange": "NYQ"
  },
  "valuacion": {
-  "pe": 48.597935,
-  "forward_pe": 17.43384,
-  "pb": -109.078285,
-  "peg": 6.98,
-  "ev_ebitda": 18.12
+  "pe": null,
+  "forward_pe": null,
+  "pb": null,
+  "peg": null,
+  "ev_ebitda": null
  },
  "rentabilidad": {
   "roe": null,
-  "roa": 0.10736,
-  "margen_operativo": 0.36635,
-  "margen_neto": 0.15666
+  "roa": null,
+  "margen_operativo": null,
+  "margen_neto": null
  },
  "dividendos": {
-  "dividend_yield": 0.024146836,
-  "payout_ratio": 1.1735
+  "dividend_yield": null,
+  "payout_ratio": null
  },
  "tamano": {
-  "market_cap": 499952582656.0,
-  "enterprise_value": 577151500288.0
+  "market_cap": 495869402322.17993,
+  "enterprise_value": null
  },
  "precio": {
-  "actual": 282.84,
+  "actual": 280.53,
   "low_52w": 190.75,
-  "high_52w": 302.98,
-  "beta": 0.199
+  "high_52w": 302.9800109863281,
+  "beta": null
  },
  "proximos": {
-  "earnings_date": "2027-02-03",
-  "ex_div_date": "2027-01-15"
+  "earnings_date": null,
+  "ex_div_date": null
  },
- "obtenido": "2026-12-15"
+ "obtenido": "2026-12-16"
 }

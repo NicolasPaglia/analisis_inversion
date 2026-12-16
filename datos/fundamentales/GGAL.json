@@ -2,43 +2,43 @@
  "ticker": "GGAL",
  "yf_symbol": "GGAL.BA",
  "meta": {
-  "nombre": "Grupo Financiero Galicia S.A.",
-  "sector": "Financial Services",
-  "industria": "Banks - Regional",
-  "pais": "Argentina",
+  "nombre": null,
+  "sector": null,
+  "industria": null,
+  "pais": null,
   "moneda": "ARS",
   "exchange": "BUE"
  },
  "valuacion": {
-  "pe": 18.666328,
-  "forward_pe": 5.4391236,
-  "pb": 0.8405617,
-  "peg": 0.24,
+  "pe": null,
+  "forward_pe": null,
+  "pb": null,
+  "peg": null,
   "ev_ebitda": null
  },
  "rentabilidad": {
-  "roe": 0.05056,
-  "roa": 0.0091,
-  "margen_operativo": 0.08123,
-  "margen_neto": 0.07256
+  "roe": null,
+  "roa": null,
+  "margen_operativo": null,
+  "margen_neto": null
  },
  "dividendos": {
-  "dividend_yield": 0.0,
-  "payout_ratio": 0.9582
+  "dividend_yield": null,
+  "payout_ratio": null
  },
  "tamano": {
-  "market_cap": 8264175058944.0,
-  "enterprise_value": 8457307553792.0
+  "market_cap": 8440863345895.0,
+  "enterprise_value": null
  },
  "precio": {
-  "actual": 5145.0,
+  "actual": 5255.0,
   "low_52w": 4347.5,
   "high_52w": 8725.0,
-  "beta": 0.339
+  "beta": null
  },
  "proximos": {
-  "earnings_date": "2027-03-03",
-  "ex_div_date": "2026-09-07"
+  "earnings_date": null,
+  "ex_div_date": null
  },
- "obtenido": "2026-12-15"
+ "obtenido": "2026-12-16"
 }

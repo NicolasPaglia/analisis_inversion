@@ -2,43 +2,43 @@
  "ticker": "LOMA",
  "yf_symbol": "LOMA.BA",
  "meta": {
-  "nombre": "Loma Negra Compañía Industrial Argentina Sociedad Anónima",
-  "sector": "Basic Materials",
-  "industria": "Building Materials",
-  "pais": "Argentina",
+  "nombre": null,
+  "sector": null,
+  "industria": null,
+  "pais": null,
   "moneda": "ARS",
   "exchange": "BUE"
  },
  "valuacion": {
-  "pe": 25.477707,
-  "forward_pe": 0.992292,
-  "pb": 1.4114895,
-  "peg": 0.81,
-  "ev_ebitda": 13.066
+  "pe": null,
+  "forward_pe": null,
+  "pb": null,
+  "peg": null,
+  "ev_ebitda": null
  },
  "rentabilidad": {
-  "roe": 0.05886,
-  "roa": 0.0224,
-  "margen_operativo": 0.0883,
-  "margen_neto": 0.08451
+  "roe": null,
+  "roa": null,
+  "margen_operativo": null,
+  "margen_neto": null
  },
  "dividendos": {
-  "dividend_yield": 0.0,
-  "payout_ratio": 0.0
+  "dividend_yield": null,
+  "payout_ratio": null
  },
  "tamano": {
-  "market_cap": 1965768179712.0,
-  "enterprise_value": 2157853278208.0
+  "market_cap": 1943828704740.0,
+  "enterprise_value": null
  },
  "precio": {
-  "actual": 3360.0,
+  "actual": 3322.5,
   "low_52w": 2625.0,
   "high_52w": 4130.0,
-  "beta": 0.688
+  "beta": null
  },
  "proximos": {
-  "earnings_date": "2027-03-04",
-  "ex_div_date": "2023-06-30"
+  "earnings_date": null,
+  "ex_div_date": null
  },
- "obtenido": "2026-12-15"
+ "obtenido": "2026-12-16"
 }

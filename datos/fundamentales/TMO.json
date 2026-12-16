@@ -2,43 +2,43 @@
  "ticker": "TMO",
  "yf_symbol": "TMO",
  "meta": {
-  "nombre": "Thermo Fisher Scientific Inc.",
-  "sector": "Healthcare",
-  "industria": "Diagnostics & Research",
-  "pais": "United States",
+  "nombre": null,
+  "sector": null,
+  "industria": null,
+  "pais": null,
   "moneda": "USD",
   "exchange": "NYQ"
  },
  "valuacion": {
-  "pe": 35.12764,
-  "forward_pe": 23.972084,
-  "pb": 4.506316,
-  "peg": 16.59,
-  "ev_ebitda": 23.456
+  "pe": null,
+  "forward_pe": null,
+  "pb": null,
+  "peg": null,
+  "ev_ebitda": null
  },
  "rentabilidad": {
-  "roe": 0.13379,
-  "roa": 0.05193,
-  "margen_operativo": 0.19062,
-  "margen_neto": 0.14935
+  "roe": null,
+  "roa": null,
+  "margen_operativo": null,
+  "margen_neto": null
  },
  "dividendos": {
-  "dividend_yield": 0.0027384213,
-  "payout_ratio": 0.096999995
+  "dividend_yield": null,
+  "payout_ratio": null
  },
  "tamano": {
-  "market_cap": 246770991104.0,
-  "enterprise_value": 284574154752.0
+  "market_cap": 245529750247.56,
+  "enterprise_value": null
  },
  "precio": {
-  "actual": 666.02,
-  "low_52w": 435.27,
-  "high_52w": 727.56,
-  "beta": 0.841
+  "actual": 662.67,
+  "low_52w": 435.2699890136719,
+  "high_52w": 727.5599975585938,
+  "beta": null
  },
  "proximos": {
-  "earnings_date": "2027-01-28",
-  "ex_div_date": "2026-12-15"
+  "earnings_date": null,
+  "ex_div_date": null
  },
- "obtenido": "2026-12-15"
+ "obtenido": "2026-12-16"
 }

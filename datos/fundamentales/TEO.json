@@ -2,43 +2,43 @@
  "ticker": "TEO",
  "yf_symbol": "TEO",
  "meta": {
-  "nombre": "Telecom Argentina S.A.",
-  "sector": "Communication Services",
-  "industria": "Telecom Services",
-  "pais": "Argentina",
+  "nombre": null,
+  "sector": null,
+  "industria": null,
+  "pais": null,
   "moneda": "USD",
   "exchange": "NYQ"
  },
  "valuacion": {
-  "pe": 7.1168833,
-  "forward_pe": 12.28025,
-  "pb": 0.77719516,
-  "peg": 0.17,
-  "ev_ebitda": 1.732
+  "pe": null,
+  "forward_pe": null,
+  "pb": null,
+  "peg": null,
+  "ev_ebitda": null
  },
  "rentabilidad": {
-  "roe": 0.13578,
-  "roa": 0.026199998,
-  "margen_operativo": 0.08441,
-  "margen_neto": 0.11835
+  "roe": null,
+  "roa": null,
+  "margen_operativo": null,
+  "margen_neto": null
  },
  "dividendos": {
-  "dividend_yield": 1.2598891,
-  "payout_ratio": 0.024
+  "dividend_yield": null,
+  "payout_ratio": null
  },
  "tamano": {
-  "market_cap": 4720884224.0,
-  "enterprise_value": 4980329676800.0
+  "market_cap": 4725191493.940001,
+  "enterprise_value": null
  },
  "precio": {
-  "actual": 10.96,
-  "low_52w": 9.42,
-  "high_52w": 16.34,
-  "beta": 0.404
+  "actual": 10.97,
+  "low_52w": 9.420000076293945,
+  "high_52w": 16.34000015258789,
+  "beta": null
  },
  "proximos": {
-  "earnings_date": "2027-03-09",
-  "ex_div_date": "2025-11-24"
+  "earnings_date": null,
+  "ex_div_date": null
  },
- "obtenido": "2026-12-15"
+ "obtenido": "2026-12-16"
 }

@@ -2,43 +2,43 @@
  "ticker": "MSFT",
  "yf_symbol": "MSFT",
  "meta": {
-  "nombre": "Microsoft Corporation",
-  "sector": "Technology",
-  "industria": "Software - Infrastructure",
-  "pais": "United States",
+  "nombre": null,
+  "sector": null,
+  "industria": null,
+  "pais": null,
   "moneda": "USD",
   "exchange": "NMS"
  },
  "valuacion": {
-  "pe": 22.339775,
-  "forward_pe": 17.684446,
-  "pb": 6.756485,
-  "peg": 1.36,
-  "ev_ebitda": 15.797
+  "pe": null,
+  "forward_pe": null,
+  "pb": null,
+  "peg": null,
+  "ev_ebitda": null
  },
  "rentabilidad": {
-  "roe": 0.34221,
-  "roa": 0.14408,
-  "margen_operativo": 0.47104,
-  "margen_neto": 0.41169998
+  "roe": null,
+  "roa": null,
+  "margen_operativo": null,
+  "margen_neto": null
  },
  "dividendos": {
-  "dividend_yield": 0.008664378,
-  "payout_ratio": 0.19
+  "dividend_yield": null,
+  "payout_ratio": null
  },
  "tamano": {
-  "market_cap": 3178634674176.0,
-  "enterprise_value": 3249244209152.0
+  "market_cap": 3135933435418.5596,
+  "enterprise_value": null
  },
  "precio": {
-  "actual": 428.0301,
-  "low_52w": 349.2,
-  "high_52w": 559.15,
-  "beta": 1.057
+  "actual": 422.28,
+  "low_52w": 349.20001220703125,
+  "high_52w": 559.1500244140625,
+  "beta": null
  },
  "proximos": {
-  "earnings_date": "2027-01-27",
-  "ex_div_date": "2027-02-18"
+  "earnings_date": null,
+  "ex_div_date": null
  },
- "obtenido": "2026-12-15"
+ "obtenido": "2026-12-16"
 }

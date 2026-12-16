@@ -2,43 +2,43 @@
  "ticker": "BBD",
  "yf_symbol": "BBD",
  "meta": {
-  "nombre": "Banco Bradesco S.A.",
-  "sector": "Financial Services",
-  "industria": "Banks - Regional",
-  "pais": "Brazil",
+  "nombre": null,
+  "sector": null,
+  "industria": null,
+  "pais": null,
   "moneda": "USD",
   "exchange": "NYQ"
  },
  "valuacion": {
-  "pe": 5.188889,
-  "forward_pe": 5.0098696,
-  "pb": 0.63607484,
-  "peg": 0.6,
+  "pe": null,
+  "forward_pe": null,
+  "pb": null,
+  "peg": null,
   "ev_ebitda": null
  },
  "rentabilidad": {
-  "roe": 0.14195,
-  "roa": 0.01124,
-  "margen_operativo": 0.33207,
-  "margen_neto": 0.27267
+  "roe": null,
+  "roa": null,
+  "margen_operativo": null,
+  "margen_neto": null
  },
  "dividendos": {
-  "dividend_yield": 0.57124466,
-  "payout_ratio": 0.5352
+  "dividend_yield": null,
+  "payout_ratio": null
  },
  "tamano": {
-  "market_cap": 26071156736.0,
-  "enterprise_value": 560039854080.0
+  "market_cap": 25792022905.11,
+  "enterprise_value": null
  },
  "precio": {
-  "actual": 2.335,
-  "low_52w": 2.22,
-  "high_52w": 4.58,
-  "beta": 0.28
+  "actual": 2.31,
+  "low_52w": 2.2200000286102295,
+  "high_52w": 4.579999923706055,
+  "beta": null
  },
  "proximos": {
-  "earnings_date": "2027-02-04",
-  "ex_div_date": "2026-12-03"
+  "earnings_date": null,
+  "ex_div_date": null
  },
- "obtenido": "2026-12-15"
+ "obtenido": "2026-12-16"
 }

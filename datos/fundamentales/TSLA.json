@@ -2,43 +2,43 @@
  "ticker": "TSLA",
  "yf_symbol": "TSLA",
  "meta": {
-  "nombre": "Tesla, Inc.",
-  "sector": "Consumer Cyclical",
-  "industria": "Auto Manufacturers",
-  "pais": "United States",
+  "nombre": null,
+  "sector": null,
+  "industria": null,
+  "pais": null,
   "moneda": "USD",
   "exchange": "NMS"
  },
  "valuacion": {
-  "pe": 409.96667,
-  "forward_pe": 170.42574,
-  "pb": 16.33478,
-  "peg": 35.74,
-  "ev_ebitda": 137.344
+  "pe": null,
+  "forward_pe": null,
+  "pb": null,
+  "peg": null,
+  "ev_ebitda": null
  },
  "rentabilidad": {
-  "roe": 0.03844,
-  "roa": 0.01512,
-  "margen_operativo": 0.03403,
-  "margen_neto": 0.031070001
+  "roe": null,
+  "roa": null,
+  "margen_operativo": null,
+  "margen_neto": null
  },
  "dividendos": {
-  "dividend_yield": 0.0,
-  "payout_ratio": 0.0
+  "dividend_yield": null,
+  "payout_ratio": null
  },
  "tamano": {
-  "market_cap": 1458449154048.0,
-  "enterprise_value": 1404749479936.0
+  "market_cap": 1447420904666.28,
+  "enterprise_value": null
  },
  "precio": {
-  "actual": 368.97,
-  "low_52w": 297.38,
-  "high_52w": 498.83,
-  "beta": 1.713
+  "actual": 366.18,
+  "low_52w": 297.3800048828125,
+  "high_52w": 498.8299865722656,
+  "beta": null
  },
  "proximos": {
-  "earnings_date": "2027-01-27",
+  "earnings_date": null,
   "ex_div_date": null
  },
- "obtenido": "2026-12-15"
+ "obtenido": "2026-12-16"
 }

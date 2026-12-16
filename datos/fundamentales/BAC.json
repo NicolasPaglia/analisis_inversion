@@ -2,43 +2,43 @@
  "ticker": "BAC",
  "yf_symbol": "BAC",
  "meta": {
-  "nombre": "Bank of America Corporation",
-  "sector": "Financial Services",
-  "industria": "Banks - Diversified",
-  "pais": "United States",
+  "nombre": null,
+  "sector": null,
+  "industria": null,
+  "pais": null,
   "moneda": "USD",
   "exchange": "NYQ"
  },
  "valuacion": {
-  "pe": 10.486873,
-  "forward_pe": 8.495729,
-  "pb": 1.1193478,
-  "peg": 2.28,
+  "pe": null,
+  "forward_pe": null,
+  "pb": null,
+  "peg": null,
   "ev_ebitda": null
  },
  "rentabilidad": {
-  "roe": 0.1073,
-  "roa": 0.00944,
-  "margen_operativo": 0.35306,
-  "margen_neto": 0.28064
+  "roe": null,
+  "roa": null,
+  "margen_operativo": null,
+  "margen_neto": null
  },
  "dividendos": {
-  "dividend_yield": 0.026208766,
-  "payout_ratio": 0.2762
+  "dividend_yield": null,
+  "payout_ratio": null
  },
  "tamano": {
-  "market_cap": 303195193344.0,
-  "enterprise_value": 268927254528.0
+  "market_cap": 305058240155.26,
+  "enterprise_value": null
  },
  "precio": {
-  "actual": 43.94,
-  "low_52w": 43.815,
-  "high_52w": 65.23,
-  "beta": 1.187
+  "actual": 44.21,
+  "low_52w": 43.625,
+  "high_52w": 65.2300033569336,
+  "beta": null
  },
  "proximos": {
-  "earnings_date": "2027-01-15",
-  "ex_div_date": "2026-12-04"
+  "earnings_date": null,
+  "ex_div_date": null
  },
- "obtenido": "2026-12-15"
+ "obtenido": "2026-12-16"
 }

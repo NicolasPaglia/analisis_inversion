@@ -2,43 +2,43 @@
  "ticker": "AMD",
  "yf_symbol": "AMD",
  "meta": {
-  "nombre": "Advanced Micro Devices, Inc.",
-  "sector": "Technology",
-  "industria": "Semiconductors",
-  "pais": "United States",
+  "nombre": null,
+  "sector": null,
+  "industria": null,
+  "pais": null,
   "moneda": "USD",
   "exchange": "NMS"
  },
  "valuacion": {
-  "pe": 87.63889,
-  "forward_pe": 23.25029,
-  "pb": 9.835495,
-  "peg": 11.54,
-  "ev_ebitda": 59.536
+  "pe": null,
+  "forward_pe": null,
+  "pb": null,
+  "peg": null,
+  "ev_ebitda": null
  },
  "rentabilidad": {
-  "roe": 0.1196,
-  "roa": 0.05895,
-  "margen_operativo": 0.17820999,
-  "margen_neto": 0.16769
+  "roe": null,
+  "roa": null,
+  "margen_operativo": null,
+  "margen_neto": null
  },
  "dividendos": {
-  "dividend_yield": 0.0,
-  "payout_ratio": 0.0
+  "dividend_yield": null,
+  "payout_ratio": null
  },
  "tamano": {
-  "market_cap": 678825164800.0,
-  "enterprise_value": 663410638848.0
+  "market_cap": 688159714597.67,
+  "enterprise_value": null
  },
  "precio": {
-  "actual": 410.15,
-  "low_52w": 188.22,
-  "high_52w": 658.52,
-  "beta": 2.573
+  "actual": 415.79,
+  "low_52w": 188.22000122070312,
+  "high_52w": 658.52001953125,
+  "beta": null
  },
  "proximos": {
-  "earnings_date": "2027-02-02",
-  "ex_div_date": "1995-04-27"
+  "earnings_date": null,
+  "ex_div_date": null
  },
- "obtenido": "2026-12-15"
+ "obtenido": "2026-12-16"
 }

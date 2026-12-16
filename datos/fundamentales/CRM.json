@@ -2,43 +2,43 @@
  "ticker": "CRM",
  "yf_symbol": "CRM",
  "meta": {
-  "nombre": "Salesforce, Inc.",
-  "sector": "Technology",
-  "industria": "Software - Application",
-  "pais": "United States",
+  "nombre": null,
+  "sector": null,
+  "industria": null,
+  "pais": null,
   "moneda": "USD",
   "exchange": "NYQ"
  },
  "valuacion": {
-  "pe": 14.429589,
-  "forward_pe": 10.0560875,
-  "pb": 3.1460717,
-  "peg": 0.33,
-  "ev_ebitda": 12.668
+  "pe": null,
+  "forward_pe": null,
+  "pb": null,
+  "peg": null,
+  "ev_ebitda": null
  },
  "rentabilidad": {
-  "roe": 0.19033001,
-  "roa": 0.059109997,
-  "margen_operativo": 0.21486,
-  "margen_neto": 0.21209998
+  "roe": null,
+  "roa": null,
+  "margen_operativo": null,
+  "margen_neto": null
  },
  "dividendos": {
-  "dividend_yield": 0.010553191,
-  "payout_ratio": 0.1547
+  "dividend_yield": null,
+  "payout_ratio": null
  },
  "tamano": {
-  "market_cap": 128872398848.0,
-  "enterprise_value": 165879005184.0
+  "market_cap": 128235600000.0,
+  "enterprise_value": null
  },
  "precio": {
-  "actual": 161.9,
-  "low_52w": 146.32,
-  "high_52w": 269.11,
-  "beta": 1.271
+  "actual": 161.1,
+  "low_52w": 146.32000732421875,
+  "high_52w": 269.1099853515625,
+  "beta": null
  },
  "proximos": {
-  "earnings_date": "2027-02-24",
-  "ex_div_date": "2026-12-17"
+  "earnings_date": null,
+  "ex_div_date": null
  },
- "obtenido": "2026-12-15"
+ "obtenido": "2026-12-16"
 }

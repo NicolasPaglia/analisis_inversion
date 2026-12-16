@@ -2,43 +2,43 @@
  "ticker": "COME",
  "yf_symbol": "COME.BA",
  "meta": {
-  "nombre": "Sociedad Comercial del Plata S.A.",
-  "sector": "Industrials",
-  "industria": "Conglomerates",
-  "pais": "Argentina",
+  "nombre": null,
+  "sector": null,
+  "industria": null,
+  "pais": null,
   "moneda": "ARS",
   "exchange": "BUE"
  },
  "valuacion": {
-  "pe": 16.558558,
-  "forward_pe": 9.213032,
-  "pb": 0.3768015,
-  "peg": 0.47,
-  "ev_ebitda": 14.389
+  "pe": null,
+  "forward_pe": null,
+  "pb": null,
+  "peg": null,
+  "ev_ebitda": null
  },
  "rentabilidad": {
-  "roe": 0.04662,
-  "roa": -0.00532,
-  "margen_operativo": -0.0108,
-  "margen_neto": 0.03249
+  "roe": null,
+  "roa": null,
+  "margen_operativo": null,
+  "margen_neto": null
  },
  "dividendos": {
-  "dividend_yield": 0.0,
-  "payout_ratio": 0.0
+  "dividend_yield": null,
+  "payout_ratio": null
  },
  "tamano": {
-  "market_cap": 257319993344.0,
-  "enterprise_value": 268344868864.0
+  "market_cap": 265719993591.3086,
+  "enterprise_value": null
  },
  "precio": {
-  "actual": 36.76,
-  "low_52w": 26.2,
-  "high_52w": 69.1,
-  "beta": -0.074
+  "actual": 37.959999084472656,
+  "low_52w": 26.200000762939453,
+  "high_52w": 69.0999984741211,
+  "beta": null
  },
  "proximos": {
   "earnings_date": null,
-  "ex_div_date": "2025-05-12"
+  "ex_div_date": null
  },
- "obtenido": "2026-12-15"
+ "obtenido": "2026-12-16"
 }

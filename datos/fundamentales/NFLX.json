@@ -2,43 +2,43 @@
  "ticker": "NFLX",
  "yf_symbol": "NFLX",
  "meta": {
-  "nombre": "Netflix, Inc.",
-  "sector": "Communication Services",
-  "industria": "Entertainment",
-  "pais": "United States",
+  "nombre": null,
+  "sector": null,
+  "industria": null,
+  "pais": null,
   "moneda": "USD",
   "exchange": "NMS"
  },
  "valuacion": {
-  "pe": 16.820808,
-  "forward_pe": 15.489146,
-  "pb": 8.160404,
-  "peg": 0.67,
-  "ev_ebitda": 15.872
+  "pe": null,
+  "forward_pe": null,
+  "pb": null,
+  "peg": null,
+  "ev_ebitda": null
  },
  "rentabilidad": {
-  "roe": 0.53463,
-  "roa": 0.17124,
-  "margen_operativo": 0.31296,
-  "margen_neto": 0.29691
+  "roe": null,
+  "roa": null,
+  "margen_operativo": null,
+  "margen_neto": null
  },
  "dividendos": {
-  "dividend_yield": 0.0,
-  "payout_ratio": 0.0
+  "dividend_yield": null,
+  "payout_ratio": null
  },
  "tamano": {
-  "market_cap": 238988181504.0,
-  "enterprise_value": 253263659008.0
+  "market_cap": 240507508138.71,
+  "enterprise_value": null
  },
  "precio": {
-  "actual": 58.2,
-  "low_52w": 56.56,
-  "high_52w": 108.95,
-  "beta": 1.59
+  "actual": 58.57,
+  "low_52w": 56.560001373291016,
+  "high_52w": 108.94999694824219,
+  "beta": null
  },
  "proximos": {
-  "earnings_date": "2027-01-21",
+  "earnings_date": null,
   "ex_div_date": null
  },
- "obtenido": "2026-12-15"
+ "obtenido": "2026-12-16"
 }

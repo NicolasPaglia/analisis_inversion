@@ -2,43 +2,43 @@
  "ticker": "YPF",
  "yf_symbol": "YPF",
  "meta": {
-  "nombre": "YPF Sociedad Anónima",
-  "sector": "Energy",
-  "industria": "Oil & Gas Integrated",
-  "pais": "Argentina",
+  "nombre": null,
+  "sector": null,
+  "industria": null,
+  "pais": null,
   "moneda": "USD",
   "exchange": "NYQ"
  },
  "valuacion": {
-  "pe": 6.3683248,
-  "forward_pe": 5.8342586,
-  "pb": 0.9990152,
-  "peg": 0.13,
-  "ev_ebitda": 1.0
+  "pe": null,
+  "forward_pe": null,
+  "pb": null,
+  "peg": null,
+  "ev_ebitda": null
  },
  "rentabilidad": {
-  "roe": 0.17413001,
-  "roa": 0.09919,
-  "margen_operativo": 0.22389,
-  "margen_neto": 0.09759
+  "roe": null,
+  "roa": null,
+  "margen_operativo": null,
+  "margen_neto": null
  },
  "dividendos": {
-  "dividend_yield": 0.0,
-  "payout_ratio": 0.0
+  "dividend_yield": null,
+  "payout_ratio": null
  },
  "tamano": {
-  "market_cap": 13600757760.0,
-  "enterprise_value": 11562579394560.0
+  "market_cap": 13431631880.949999,
+  "enterprise_value": null
  },
  "precio": {
-  "actual": 34.58,
-  "low_52w": 30.7,
-  "high_52w": 57.87,
-  "beta": -0.033
+  "actual": 34.15,
+  "low_52w": 30.700000762939453,
+  "high_52w": 57.869998931884766,
+  "beta": null
  },
  "proximos": {
-  "earnings_date": "2027-02-11",
-  "ex_div_date": "2019-07-09"
+  "earnings_date": null,
+  "ex_div_date": null
  },
- "obtenido": "2026-12-15"
+ "obtenido": "2026-12-16"
 }

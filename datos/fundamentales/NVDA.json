@@ -2,43 +2,43 @@
  "ticker": "NVDA",
  "yf_symbol": "NVDA",
  "meta": {
-  "nombre": "NVIDIA Corporation",
-  "sector": "Technology",
-  "industria": "Semiconductors",
-  "pais": "United States",
+  "nombre": null,
+  "sector": null,
+  "industria": null,
+  "pais": null,
   "moneda": "USD",
   "exchange": "NMS"
  },
  "valuacion": {
-  "pe": 13.02363,
-  "forward_pe": 7.29436,
-  "pb": 10.941166,
-  "peg": 0.14,
-  "ev_ebitda": 12.039
+  "pe": null,
+  "forward_pe": null,
+  "pb": null,
+  "peg": null,
+  "ev_ebitda": null
  },
  "rentabilidad": {
-  "roe": 1.17364,
-  "roa": 0.56036,
-  "margen_operativo": 0.66082,
-  "margen_neto": 0.62535
+  "roe": null,
+  "roa": null,
+  "margen_operativo": null,
+  "margen_neto": null
  },
  "dividendos": {
-  "dividend_yield": 0.004206439,
-  "payout_ratio": 0.0559
+  "dividend_yield": null,
+  "payout_ratio": null
  },
  "tamano": {
-  "market_cap": 2909999988736.0,
-  "enterprise_value": 2928862035968.0
+  "market_cap": 2861280000000.0,
+  "enterprise_value": null
  },
  "precio": {
-  "actual": 121.25,
-  "low_52w": 119.77,
-  "high_52w": 243.37,
-  "beta": 2.318
+  "actual": 119.22,
+  "low_52w": 119.11000061035156,
+  "high_52w": 243.3699951171875,
+  "beta": null
  },
  "proximos": {
-  "earnings_date": "2027-02-24",
-  "ex_div_date": "2026-12-02"
+  "earnings_date": null,
+  "ex_div_date": null
  },
- "obtenido": "2026-12-15"
+ "obtenido": "2026-12-16"
 }

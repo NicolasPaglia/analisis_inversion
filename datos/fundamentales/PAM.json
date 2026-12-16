@@ -2,43 +2,43 @@
  "ticker": "PAM",
  "yf_symbol": "PAM",
  "meta": {
-  "nombre": "Pampa Energía S.A.",
-  "sector": "Industrials",
-  "industria": "Conglomerates",
-  "pais": "Argentina",
+  "nombre": null,
+  "sector": null,
+  "industria": null,
+  "pais": null,
   "moneda": "USD",
   "exchange": "NYQ"
  },
  "valuacion": {
-  "pe": 5.302504,
-  "forward_pe": 5.5725546,
-  "pb": 0.8681245,
-  "peg": 0.18,
-  "ev_ebitda": 5.424
+  "pe": null,
+  "forward_pe": null,
+  "pb": null,
+  "peg": null,
+  "ev_ebitda": null
  },
  "rentabilidad": {
-  "roe": 0.17987,
-  "roa": 0.04106,
-  "margen_operativo": 0.18029,
-  "margen_neto": 0.25841
+  "roe": null,
+  "roa": null,
+  "margen_operativo": null,
+  "margen_neto": null
  },
  "dividendos": {
-  "dividend_yield": 0.0,
-  "payout_ratio": 0.0
+  "dividend_yield": null,
+  "payout_ratio": null
  },
  "tamano": {
-  "market_cap": 3552928000.0,
-  "enterprise_value": 5254084608.0
+  "market_cap": 3564650771.5,
+  "enterprise_value": null
  },
  "precio": {
-  "actual": 66.2813,
-  "low_52w": 59.88,
-  "high_52w": 91.38,
-  "beta": -0.182
+  "actual": 66.5,
+  "low_52w": 59.880001068115234,
+  "high_52w": 91.37999725341797,
+  "beta": null
  },
  "proximos": {
-  "earnings_date": "2027-02-24",
-  "ex_div_date": "2011-01-11"
+  "earnings_date": null,
+  "ex_div_date": null
  },
- "obtenido": "2026-12-15"
+ "obtenido": "2026-12-16"
 }

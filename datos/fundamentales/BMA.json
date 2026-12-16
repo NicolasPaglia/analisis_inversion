@@ -2,43 +2,43 @@
  "ticker": "BMA",
  "yf_symbol": "BMA.BA",
  "meta": {
-  "nombre": "Banco Macro S.A.",
-  "sector": "Financial Services",
-  "industria": "Banks - Regional",
-  "pais": "Argentina",
+  "nombre": null,
+  "sector": null,
+  "industria": null,
+  "pais": null,
   "moneda": "ARS",
   "exchange": "BUE"
  },
  "valuacion": {
-  "pe": 11.163074,
-  "forward_pe": 6.6522064,
-  "pb": 0.94316643,
-  "peg": 0.05,
+  "pe": null,
+  "forward_pe": null,
+  "pb": null,
+  "peg": null,
   "ev_ebitda": null
  },
  "rentabilidad": {
-  "roe": 0.08875,
-  "roa": 0.02169,
-  "margen_operativo": 0.20698,
-  "margen_neto": 0.11928
+  "roe": null,
+  "roa": null,
+  "margen_operativo": null,
+  "margen_neto": null
  },
  "dividendos": {
-  "dividend_yield": 0.02246305,
-  "payout_ratio": 0.7473
+  "dividend_yield": null,
+  "payout_ratio": null
  },
  "tamano": {
-  "market_cap": 6246311133184.0,
-  "enterprise_value": 4617607839744.0
+  "market_cap": 6284053626030.0,
+  "enterprise_value": null
  },
  "precio": {
-  "actual": 9930.0,
+  "actual": 9990.0,
   "low_52w": 8280.0,
   "high_52w": 16240.0,
-  "beta": 0.447
+  "beta": null
  },
  "proximos": {
-  "earnings_date": "2027-02-24",
-  "ex_div_date": "2026-07-06"
+  "earnings_date": null,
+  "ex_div_date": null
  },
- "obtenido": "2026-12-15"
+ "obtenido": "2026-12-16"
 }

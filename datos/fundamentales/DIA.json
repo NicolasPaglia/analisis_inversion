@@ -2,7 +2,7 @@
  "ticker": "DIA",
  "yf_symbol": "DIA",
  "meta": {
-  "nombre": "State Street SPDR Dow Jones Industrial Average ETF Trust",
+  "nombre": null,
   "sector": null,
   "industria": null,
   "pais": null,
@@ -10,9 +10,9 @@
   "exchange": "PCX"
  },
  "valuacion": {
-  "pe": 18.661541,
+  "pe": null,
   "forward_pe": null,
-  "pb": 1.3441879,
+  "pb": null,
   "peg": null,
   "ev_ebitda": null
  },
@@ -23,7 +23,7 @@
   "margen_neto": null
  },
  "dividendos": {
-  "dividend_yield": 0.011580227,
+  "dividend_yield": null,
   "payout_ratio": null
  },
  "tamano": {
@@ -31,8 +31,8 @@
   "enterprise_value": null
  },
  "precio": {
-  "actual": 481.4800109863281,
-  "low_52w": 450.44,
+  "actual": 477.56,
+  "low_52w": 450.44000244140625,
   "high_52w": 546.75,
   "beta": null
  },
@@ -40,5 +40,5 @@
   "earnings_date": null,
   "ex_div_date": null
  },
- "obtenido": "2026-12-15"
+ "obtenido": "2026-12-16"
 }

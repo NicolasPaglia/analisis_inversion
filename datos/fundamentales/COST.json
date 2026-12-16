@@ -2,43 +2,43 @@
  "ticker": "COST",
  "yf_symbol": "COST",
  "meta": {
-  "nombre": "Costco Wholesale Corporation",
-  "sector": "Consumer Defensive",
-  "industria": "Discount Stores",
-  "pais": "United States",
+  "nombre": null,
+  "sector": null,
+  "industria": null,
+  "pais": null,
   "moneda": "USD",
   "exchange": "NMS"
  },
  "valuacion": {
-  "pe": 46.71533,
-  "forward_pe": 40.805676,
-  "pb": 19.041952,
-  "peg": 3.5,
-  "ev_ebitda": 30.282
+  "pe": null,
+  "forward_pe": null,
+  "pb": null,
+  "peg": null,
+  "ev_ebitda": null
  },
  "rentabilidad": {
-  "roe": 0.35958,
-  "roa": 0.08407,
-  "margen_operativo": 0.03841,
-  "margen_neto": 0.03125
+  "roe": null,
+  "roa": null,
+  "margen_operativo": null,
+  "margen_neto": null
  },
  "dividendos": {
-  "dividend_yield": 0.0040904526,
-  "payout_ratio": 0.2669
+  "dividend_yield": null,
+  "payout_ratio": null
  },
  "tamano": {
-  "market_cap": 454452215808.0,
-  "enterprise_value": 445329375232.0
+  "market_cap": 449042289810.0,
+  "enterprise_value": null
  },
  "precio": {
-  "actual": 1024.0,
-  "low_52w": 844.06,
-  "high_52w": 1123.67,
-  "beta": 0.823
+  "actual": 1011.81,
+  "low_52w": 846.7999877929688,
+  "high_52w": 1123.6700439453125,
+  "beta": null
  },
  "proximos": {
-  "earnings_date": "2027-03-04",
-  "ex_div_date": "2026-11-24"
+  "earnings_date": null,
+  "ex_div_date": null
  },
- "obtenido": "2026-12-15"
+ "obtenido": "2026-12-16"
 }

@@ -2,43 +2,43 @@
  "ticker": "PFE",
  "yf_symbol": "PFE",
  "meta": {
-  "nombre": "Pfizer Inc.",
-  "sector": "Healthcare",
-  "industria": "Drug Manufacturers - General",
-  "pais": "United States",
+  "nombre": null,
+  "sector": null,
+  "industria": null,
+  "pais": null,
   "moneda": "USD",
   "exchange": "NYQ"
  },
  "valuacion": {
-  "pe": 38.81884,
-  "forward_pe": 9.097239,
-  "pb": 1.7154477,
-  "peg": 13.87,
-  "ev_ebitda": 8.373
+  "pe": null,
+  "forward_pe": null,
+  "pb": null,
+  "peg": null,
+  "ev_ebitda": null
  },
  "rentabilidad": {
-  "roe": 0.04468,
-  "roa": 0.05593,
-  "margen_operativo": 0.29066,
-  "margen_neto": 0.06339
+  "roe": null,
+  "roa": null,
+  "margen_operativo": null,
+  "margen_neto": null
  },
  "dividendos": {
-  "dividend_yield": 0.07689557,
-  "payout_ratio": 2.4571002
+  "dividend_yield": null,
+  "payout_ratio": null
  },
  "tamano": {
-  "market_cap": 152670584832.0,
-  "enterprise_value": 208795910144.0
+  "market_cap": 151559110760.47,
+  "enterprise_value": null
  },
  "precio": {
-  "actual": 26.785,
-  "low_52w": 23.62,
-  "high_52w": 31.44,
-  "beta": 0.312
+  "actual": 26.59,
+  "low_52w": 23.6200008392334,
+  "high_52w": 31.440000534057617,
+  "beta": null
  },
  "proximos": {
-  "earnings_date": "2027-02-02",
-  "ex_div_date": "2027-01-22"
+  "earnings_date": null,
+  "ex_div_date": null
  },
- "obtenido": "2026-12-15"
+ "obtenido": "2026-12-16"
 }
