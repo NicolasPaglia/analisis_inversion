@@ -2,43 +2,43 @@
  "ticker": "HD",
  "yf_symbol": "HD",
  "meta": {
-  "nombre": null,
-  "sector": null,
-  "industria": null,
-  "pais": null,
+  "nombre": "The Home Depot, Inc.",
+  "sector": "Consumer Cyclical",
+  "industria": "Home Improvement Retail",
+  "pais": "United States",
   "moneda": "USD",
   "exchange": "NYQ"
  },
  "valuacion": {
-  "pe": null,
-  "forward_pe": null,
-  "pb": null,
-  "peg": null,
-  "ev_ebitda": null
+  "pe": 23.055439,
+  "forward_pe": 20.946941,
+  "pb": 18.081453,
+  "peg": 239.93,
+  "ev_ebitda": 15.658
  },
  "rentabilidad": {
-  "roe": null,
-  "roa": null,
-  "margen_operativo": null,
-  "margen_neto": null
+  "roe": 0.94803,
+  "roa": 0.1179,
+  "margen_operativo": 0.11919,
+  "margen_neto": 0.08375
  },
  "dividendos": {
-  "dividend_yield": null,
-  "payout_ratio": null
+  "dividend_yield": 0.007053339,
+  "payout_ratio": 0.6451
  },
  "tamano": {
-  "market_cap": 329630511273.98,
-  "enterprise_value": null
+  "market_cap": 327834370048.0,
+  "enterprise_value": 387837362176.0
  },
  "precio": {
-  "actual": 330.34,
-  "low_52w": 277.1499938964844,
-  "high_52w": 397.6300048828125,
-  "beta": null
+  "actual": 328.54,
+  "low_52w": 277.15,
+  "high_52w": 397.63,
+  "beta": 0.907
  },
  "proximos": {
-  "earnings_date": null,
-  "ex_div_date": null
+  "earnings_date": "2027-02-23",
+  "ex_div_date": "2026-12-03"
  },
- "obtenido": "2026-12-16"
+ "obtenido": "2026-12-17"
 }

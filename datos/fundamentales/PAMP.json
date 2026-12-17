@@ -2,43 +2,43 @@
  "ticker": "PAMP",
  "yf_symbol": "PAMP.BA",
  "meta": {
-  "nombre": null,
-  "sector": null,
-  "industria": null,
-  "pais": null,
+  "nombre": "Pampa Energía S.A.",
+  "sector": "Industrials",
+  "industria": "Conglomerates",
+  "pais": "Argentina",
   "moneda": "ARS",
   "exchange": "BUE"
  },
  "valuacion": {
-  "pe": null,
-  "forward_pe": null,
-  "pb": null,
-  "peg": null,
-  "ev_ebitda": null
+  "pe": 6.422939,
+  "forward_pe": 5.6203065,
+  "pb": 0.98871976,
+  "peg": 0.23,
+  "ev_ebitda": 6417.292
  },
  "rentabilidad": {
-  "roe": null,
-  "roa": null,
-  "margen_operativo": null,
-  "margen_neto": null
+  "roe": 0.17987,
+  "roa": 0.04106,
+  "margen_operativo": 0.18029,
+  "margen_neto": 0.25841
  },
  "dividendos": {
-  "dividend_yield": null,
-  "payout_ratio": null
+  "dividend_yield": 0.0,
+  "payout_ratio": 0.0
  },
  "tamano": {
-  "market_cap": 6288392357282.5,
-  "enterprise_value": null
+  "market_cap": 6177834401792.0,
+  "enterprise_value": 6216046084096.0
  },
  "precio": {
-  "actual": 4692.5,
+  "actual": 4610.0,
   "low_52w": 4070.0,
   "high_52w": 5700.0,
-  "beta": null
+  "beta": -0.182
  },
  "proximos": {
-  "earnings_date": null,
-  "ex_div_date": null
+  "earnings_date": "2027-02-24",
+  "ex_div_date": "2011-03-21"
  },
- "obtenido": "2026-12-16"
+ "obtenido": "2026-12-17"
 }

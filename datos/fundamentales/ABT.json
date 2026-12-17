@@ -2,43 +2,43 @@
  "ticker": "ABT",
  "yf_symbol": "ABT",
  "meta": {
-  "nombre": null,
-  "sector": null,
-  "industria": null,
-  "pais": null,
+  "nombre": "Abbott Laboratories",
+  "sector": "Healthcare",
+  "industria": "Medical Devices",
+  "pais": "United States",
   "moneda": "USD",
   "exchange": "NYQ"
  },
  "valuacion": {
-  "pe": null,
-  "forward_pe": null,
-  "pb": null,
-  "peg": null,
-  "ev_ebitda": null
+  "pe": 39.24719,
+  "forward_pe": 17.668125,
+  "pb": 3.556785,
+  "peg": 16.58,
+  "ev_ebitda": 18.26
  },
  "rentabilidad": {
-  "roe": null,
-  "roa": null,
-  "margen_operativo": null,
-  "margen_neto": null
+  "roe": 0.09137999,
+  "roa": 0.04902,
+  "margen_operativo": 0.15648,
+  "margen_neto": 0.09747
  },
  "dividendos": {
-  "dividend_yield": null,
-  "payout_ratio": null
+  "dividend_yield": 0.024359595,
+  "payout_ratio": 0.9254
  },
  "tamano": {
-  "market_cap": 179169358623.45,
-  "enterprise_value": null
+  "market_cap": 181490171904.0,
+  "enterprise_value": 209226153984.0
  },
  "precio": {
-  "actual": 103.45,
-  "low_52w": 81.97000122070312,
-  "high_52w": 129.4600067138672,
-  "beta": null
+  "actual": 104.79,
+  "low_52w": 81.97,
+  "high_52w": 129.46,
+  "beta": 0.53
  },
  "proximos": {
-  "earnings_date": null,
-  "ex_div_date": null
+  "earnings_date": "2027-01-28",
+  "ex_div_date": "2027-01-15"
  },
- "obtenido": "2026-12-16"
+ "obtenido": "2026-12-17"
 }

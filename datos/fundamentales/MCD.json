@@ -2,43 +2,43 @@
  "ticker": "MCD",
  "yf_symbol": "MCD",
  "meta": {
-  "nombre": null,
-  "sector": null,
-  "industria": null,
-  "pais": null,
+  "nombre": "McDonald's Corporation",
+  "sector": "Consumer Cyclical",
+  "industria": "Restaurants",
+  "pais": "United States",
   "moneda": "USD",
   "exchange": "NYQ"
  },
  "valuacion": {
-  "pe": null,
-  "forward_pe": null,
-  "pb": null,
-  "peg": null,
-  "ev_ebitda": null
+  "pe": 22.445696,
+  "forward_pe": 20.45351,
+  "pb": -574.0741,
+  "peg": 4.18,
+  "ev_ebitda": 16.601
  },
  "rentabilidad": {
   "roe": null,
-  "roa": null,
-  "margen_operativo": null,
-  "margen_neto": null
+  "roa": 0.13194999,
+  "margen_operativo": 0.46077,
+  "margen_neto": 0.32377
  },
  "dividendos": {
-  "dividend_yield": null,
-  "payout_ratio": null
+  "dividend_yield": 0.026316721,
+  "payout_ratio": 0.5886
  },
  "tamano": {
-  "market_cap": 199532404976.24,
-  "enterprise_value": null
+  "market_cap": 196913954816.0,
+  "enterprise_value": 250263945216.0
  },
  "precio": {
-  "actual": 282.71,
-  "low_52w": 229.1999969482422,
+  "actual": 279.0,
+  "low_52w": 229.2,
   "high_52w": 341.75,
-  "beta": null
+  "beta": 0.399
  },
  "proximos": {
-  "earnings_date": null,
-  "ex_div_date": null
+  "earnings_date": "2027-02-11",
+  "ex_div_date": "2026-12-01"
  },
- "obtenido": "2026-12-16"
+ "obtenido": "2026-12-17"
 }

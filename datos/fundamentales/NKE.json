@@ -2,43 +2,43 @@
  "ticker": "NKE",
  "yf_symbol": "NKE",
  "meta": {
-  "nombre": null,
-  "sector": null,
-  "industria": null,
-  "pais": null,
+  "nombre": "NIKE, Inc.",
+  "sector": "Consumer Cyclical",
+  "industria": "Footwear & Accessories",
+  "pais": "United States",
   "moneda": "USD",
   "exchange": "NYQ"
  },
  "valuacion": {
-  "pe": null,
-  "forward_pe": null,
-  "pb": null,
-  "peg": null,
-  "ev_ebitda": null
+  "pe": 16.149038,
+  "forward_pe": 24.51628,
+  "pb": 3.2729223,
+  "peg": 5.72,
+  "ev_ebitda": 10.76
  },
  "rentabilidad": {
-  "roe": null,
-  "roa": null,
-  "margen_operativo": null,
-  "margen_neto": null
+  "roe": 0.21563,
+  "roa": 0.06893,
+  "margen_operativo": 0.09028,
+  "margen_neto": 0.0674
  },
  "dividendos": {
-  "dividend_yield": null,
-  "payout_ratio": null
+  "dividend_yield": 0.04852071,
+  "payout_ratio": 0.7885
  },
  "tamano": {
-  "market_cap": 50203438420.2,
-  "enterprise_value": null
+  "market_cap": 49891524608.0,
+  "enterprise_value": 52648521728.0
  },
  "precio": {
-  "actual": 33.8,
-  "low_52w": 31.969999313354492,
-  "high_52w": 68.48999786376953,
-  "beta": null
+  "actual": 33.59,
+  "low_52w": 31.97,
+  "high_52w": 68.49,
+  "beta": 1.031
  },
  "proximos": {
-  "earnings_date": null,
-  "ex_div_date": null
+  "earnings_date": "2026-12-17",
+  "ex_div_date": "2026-12-01"
  },
- "obtenido": "2026-12-16"
+ "obtenido": "2026-12-17"
 }

@@ -2,43 +2,43 @@
  "ticker": "XOM",
  "yf_symbol": "XOM",
  "meta": {
-  "nombre": null,
-  "sector": null,
-  "industria": null,
-  "pais": null,
+  "nombre": "ExxonMobil Holdings Corporation",
+  "sector": "Energy",
+  "industria": "Oil & Gas Integrated",
+  "pais": "United States",
   "moneda": "USD",
   "exchange": "NYQ"
  },
  "valuacion": {
-  "pe": null,
-  "forward_pe": null,
-  "pb": null,
-  "peg": null,
-  "ev_ebitda": null
+  "pe": 15.594479,
+  "forward_pe": 12.042898,
+  "pb": 2.2545543,
+  "peg": 0.29,
+  "ev_ebitda": 8.056
  },
  "rentabilidad": {
-  "roe": null,
-  "roa": null,
-  "margen_operativo": null,
-  "margen_neto": null
+  "roe": 0.15528,
+  "roa": 0.06753,
+  "margen_operativo": 0.12875,
+  "margen_neto": 0.10463
  },
  "dividendos": {
-  "dividend_yield": null,
-  "payout_ratio": null
+  "dividend_yield": 0.028097931,
+  "payout_ratio": 0.4239
  },
  "tamano": {
-  "market_cap": 598136386963.72,
-  "enterprise_value": null
+  "market_cap": 599237787648.0,
+  "enterprise_value": 628065763328.0
  },
  "precio": {
-  "actual": 146.63,
-  "low_52w": 115.16999816894531,
+  "actual": 146.9,
+  "low_52w": 115.17,
   "high_52w": 188.5,
-  "beta": null
+  "beta": 0.193
  },
  "proximos": {
-  "earnings_date": null,
-  "ex_div_date": null
+  "earnings_date": "2027-01-29",
+  "ex_div_date": "2026-11-16"
  },
- "obtenido": "2026-12-16"
+ "obtenido": "2026-12-17"
 }

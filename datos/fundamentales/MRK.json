@@ -2,43 +2,43 @@
  "ticker": "MRK",
  "yf_symbol": "MRK",
  "meta": {
-  "nombre": null,
-  "sector": null,
-  "industria": null,
-  "pais": null,
+  "nombre": "Merck & Co., Inc.",
+  "sector": "Healthcare",
+  "industria": "Drug Manufacturers - General",
+  "pais": "United States",
   "moneda": "USD",
   "exchange": "NYQ"
  },
  "valuacion": {
-  "pe": null,
-  "forward_pe": null,
-  "pb": null,
-  "peg": null,
-  "ev_ebitda": null
+  "pe": 134.27,
+  "forward_pe": 14.977184,
+  "pb": 7.377878,
+  "peg": 10.4,
+  "ev_ebitda": 12.726
  },
  "rentabilidad": {
-  "roe": null,
-  "roa": null,
-  "margen_operativo": null,
-  "margen_neto": null
+  "roe": 0.05057,
+  "roa": 0.11289,
+  "margen_operativo": 0.35161,
+  "margen_neto": 0.03641
  },
  "dividendos": {
-  "dividend_yield": null,
-  "payout_ratio": null
+  "dividend_yield": 0.024716785,
+  "payout_ratio": 3.4343
  },
  "tamano": {
-  "market_cap": 335125498826.72,
-  "enterprise_value": null
+  "market_cap": 331008540672.0,
+  "enterprise_value": 375314546688.0
  },
  "precio": {
-  "actual": 135.94,
-  "low_52w": 98.05999755859375,
-  "high_52w": 156.9199981689453,
-  "beta": null
+  "actual": 134.27,
+  "low_52w": 98.06,
+  "high_52w": 156.92,
+  "beta": 0.14
  },
  "proximos": {
-  "earnings_date": null,
-  "ex_div_date": null
+  "earnings_date": "2027-02-02",
+  "ex_div_date": "2026-12-15"
  },
- "obtenido": "2026-12-16"
+ "obtenido": "2026-12-17"
 }

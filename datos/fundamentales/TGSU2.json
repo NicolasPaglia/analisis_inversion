@@ -2,43 +2,43 @@
  "ticker": "TGSU2",
  "yf_symbol": "TGSU2.BA",
  "meta": {
-  "nombre": null,
-  "sector": null,
-  "industria": null,
-  "pais": null,
+  "nombre": "Transportadora de Gas del Sur S.A.",
+  "sector": "Energy",
+  "industria": "Oil & Gas Integrated",
+  "pais": "Argentina",
   "moneda": "ARS",
   "exchange": "BUE"
  },
  "valuacion": {
-  "pe": null,
-  "forward_pe": null,
-  "pb": null,
-  "peg": null,
-  "ev_ebitda": null
+  "pe": 9.923594,
+  "forward_pe": 8.898495,
+  "pb": 1.336221,
+  "peg": 0.11,
+  "ev_ebitda": 5.482
  },
  "rentabilidad": {
-  "roe": null,
-  "roa": null,
-  "margen_operativo": null,
-  "margen_neto": null
+  "roe": 0.1369,
+  "roa": 0.08469,
+  "margen_operativo": 0.43485,
+  "margen_neto": 0.26633
  },
  "dividendos": {
-  "dividend_yield": null,
-  "payout_ratio": null
+  "dividend_yield": 0.0,
+  "payout_ratio": 0.0
  },
  "tamano": {
-  "market_cap": 5860244836530.0,
-  "enterprise_value": null
+  "market_cap": 5758622105600.0,
+  "enterprise_value": 5448569716736.0
  },
  "precio": {
-  "actual": 7785.0,
+  "actual": 7650.0,
   "low_52w": 6555.0,
   "high_52w": 10700.0,
-  "beta": null
+  "beta": -0.495
  },
  "proximos": {
-  "earnings_date": null,
-  "ex_div_date": null
+  "earnings_date": "2027-02-25",
+  "ex_div_date": "2025-06-05"
  },
- "obtenido": "2026-12-16"
+ "obtenido": "2026-12-17"
 }

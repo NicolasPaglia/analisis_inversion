@@ -2,43 +2,43 @@
  "ticker": "AAPL",
  "yf_symbol": "AAPL",
  "meta": {
-  "nombre": null,
-  "sector": null,
-  "industria": null,
-  "pais": null,
+  "nombre": "Apple Inc.",
+  "sector": "Technology",
+  "industria": "Consumer Electronics",
+  "pais": "United States",
   "moneda": "USD",
   "exchange": "NMS"
  },
  "valuacion": {
-  "pe": null,
-  "forward_pe": null,
-  "pb": null,
-  "peg": null,
-  "ev_ebitda": null
+  "pe": 36.900566,
+  "forward_pe": 30.887342,
+  "pb": 42.340206,
+  "peg": 3.75,
+  "ev_ebitda": 27.895
  },
  "rentabilidad": {
-  "roe": null,
-  "roa": null,
-  "margen_operativo": null,
-  "margen_neto": null
+  "roe": 1.42257,
+  "roa": 0.25868,
+  "margen_operativo": 0.33009997,
+  "margen_neto": 0.27604
  },
  "dividendos": {
-  "dividend_yield": null,
-  "payout_ratio": null
+  "dividend_yield": 0.0032348633,
+  "payout_ratio": 0.118
  },
  "tamano": {
-  "market_cap": 4761905397760.0,
-  "enterprise_value": null
+  "market_cap": 4745774759936.0,
+  "enterprise_value": 4783531884544.0
  },
  "precio": {
-  "actual": 327.68,
-  "low_52w": 243.4199981689453,
-  "high_52w": 360.8299865722656,
-  "beta": null
+  "actual": 326.57,
+  "low_52w": 243.42,
+  "high_52w": 360.83,
+  "beta": 1.071
  },
  "proximos": {
-  "earnings_date": null,
-  "ex_div_date": null
+  "earnings_date": "2027-01-28",
+  "ex_div_date": "2026-11-12"
  },
- "obtenido": "2026-12-16"
+ "obtenido": "2026-12-17"
 }

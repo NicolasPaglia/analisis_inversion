@@ -2,43 +2,43 @@
  "ticker": "MA",
  "yf_symbol": "MA",
  "meta": {
-  "nombre": null,
-  "sector": null,
-  "industria": null,
-  "pais": null,
+  "nombre": "Mastercard Incorporated",
+  "sector": "Financial Services",
+  "industria": "Credit Services",
+  "pais": "United States",
   "moneda": "USD",
   "exchange": "NYQ"
  },
  "valuacion": {
-  "pe": null,
-  "forward_pe": null,
-  "pb": null,
-  "peg": null,
-  "ev_ebitda": null
+  "pe": 33.628468,
+  "forward_pe": 27.746704,
+  "pb": 82.996254,
+  "peg": 1.84,
+  "ev_ebitda": 24.895
  },
  "rentabilidad": {
-  "roe": null,
-  "roa": null,
-  "margen_operativo": null,
-  "margen_neto": null
+  "roe": 2.31366,
+  "roa": 0.24451,
+  "margen_operativo": 0.60069,
+  "margen_neto": 0.46732
  },
  "dividendos": {
-  "dividend_yield": null,
-  "payout_ratio": null
+  "dividend_yield": 0.0054385196,
+  "payout_ratio": 0.17629999
  },
  "tamano": {
-  "market_cap": 557448171826.32,
-  "enterprise_value": null
+  "market_cap": 559852617728.0,
+  "enterprise_value": 573313646592.0
  },
  "precio": {
-  "actual": 639.88,
-  "low_52w": 464.5199890136719,
-  "high_52w": 682.1599731445312,
-  "beta": null
+  "actual": 642.64,
+  "low_52w": 464.52,
+  "high_52w": 682.16,
+  "beta": 0.752
  },
  "proximos": {
-  "earnings_date": null,
-  "ex_div_date": null
+  "earnings_date": "2027-01-28",
+  "ex_div_date": "2027-01-08"
  },
- "obtenido": "2026-12-16"
+ "obtenido": "2026-12-17"
 }

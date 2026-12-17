@@ -2,43 +2,43 @@
  "ticker": "METR",
  "yf_symbol": "METR.BA",
  "meta": {
-  "nombre": null,
-  "sector": null,
-  "industria": null,
-  "pais": null,
+  "nombre": "MetroGAS S.A.",
+  "sector": "Utilities",
+  "industria": "Utilities - Regulated Gas",
+  "pais": "Argentina",
   "moneda": "ARS",
   "exchange": "BUE"
  },
  "valuacion": {
-  "pe": null,
+  "pe": 9.815699,
   "forward_pe": null,
-  "pb": null,
-  "peg": null,
-  "ev_ebitda": null
+  "pb": 0.8886717,
+  "peg": 1.64,
+  "ev_ebitda": 4.874
  },
  "rentabilidad": {
-  "roe": null,
-  "roa": null,
-  "margen_operativo": null,
-  "margen_neto": null
+  "roe": 0.105059996,
+  "roa": 0.07358,
+  "margen_operativo": 0.16433,
+  "margen_neto": 0.09166
  },
  "dividendos": {
-  "dividend_yield": null,
-  "payout_ratio": null
+  "dividend_yield": 0.06971826,
+  "payout_ratio": 0.8094
  },
  "tamano": {
-  "market_cap": 1433880000000.0,
-  "enterprise_value": null
+  "market_cap": 1357633945600.0,
+  "enterprise_value": 1219076554752.0
  },
  "precio": {
-  "actual": 2520.0,
+  "actual": 2386.0,
   "low_52w": 1535.0,
   "high_52w": 2800.0,
-  "beta": null
+  "beta": 0.195
  },
  "proximos": {
   "earnings_date": null,
-  "ex_div_date": null
+  "ex_div_date": "2026-07-17"
  },
- "obtenido": "2026-12-16"
+ "obtenido": "2026-12-17"
 }

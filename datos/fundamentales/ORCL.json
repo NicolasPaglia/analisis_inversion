@@ -2,43 +2,43 @@
  "ticker": "ORCL",
  "yf_symbol": "ORCL",
  "meta": {
-  "nombre": null,
-  "sector": null,
-  "industria": null,
-  "pais": null,
+  "nombre": "Oracle Corporation",
+  "sector": "Technology",
+  "industria": "Software - Infrastructure",
+  "pais": "United States",
   "moneda": "USD",
   "exchange": "NYQ"
  },
  "valuacion": {
-  "pe": null,
-  "forward_pe": null,
-  "pb": null,
-  "peg": null,
-  "ev_ebitda": null
+  "pe": 17.456522,
+  "forward_pe": 10.35794,
+  "pb": 4.2264743,
+  "peg": 1.52,
+  "ev_ebitda": 12.294
  },
  "rentabilidad": {
-  "roe": null,
-  "roa": null,
-  "margen_operativo": null,
-  "margen_neto": null
+  "roe": 0.31636,
+  "roa": 0.06283,
+  "margen_operativo": 0.35181,
+  "margen_neto": 0.22804001
  },
  "dividendos": {
-  "dividend_yield": null,
-  "payout_ratio": null
+  "dividend_yield": 0.01846381,
+  "payout_ratio": 0.3413
  },
  "tamano": {
-  "market_cap": 337710135542.72,
-  "enterprise_value": null
+  "market_cap": 350492721152.0,
+  "enterprise_value": 483262234624.0
  },
  "precio": {
-  "actual": 108.32,
-  "low_52w": 92.2699966430664,
+  "actual": 112.42,
+  "low_52w": 92.27,
   "high_52w": 250.25,
-  "beta": null
+  "beta": 1.813
  },
  "proximos": {
-  "earnings_date": null,
-  "ex_div_date": null
+  "earnings_date": "2027-03-11",
+  "ex_div_date": "2027-01-08"
  },
- "obtenido": "2026-12-16"
+ "obtenido": "2026-12-17"
 }

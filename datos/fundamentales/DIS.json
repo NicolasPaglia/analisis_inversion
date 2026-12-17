@@ -2,43 +2,43 @@
  "ticker": "DIS",
  "yf_symbol": "DIS",
  "meta": {
-  "nombre": null,
-  "sector": null,
-  "industria": null,
-  "pais": null,
+  "nombre": "The Walt Disney Company",
+  "sector": "Communication Services",
+  "industria": "Entertainment",
+  "pais": "United States",
   "moneda": "USD",
   "exchange": "NYQ"
  },
  "valuacion": {
-  "pe": null,
-  "forward_pe": null,
-  "pb": null,
-  "peg": null,
-  "ev_ebitda": null
+  "pe": 22.869564,
+  "forward_pe": 14.709515,
+  "pb": 1.9625951,
+  "peg": 0.61,
+  "ev_ebitda": 11.7
  },
  "rentabilidad": {
-  "roe": null,
-  "roa": null,
-  "margen_operativo": null,
-  "margen_neto": null
+  "roe": 0.09127,
+  "roa": 0.0525,
+  "margen_operativo": 0.16565001,
+  "margen_neto": 0.09672
  },
  "dividendos": {
-  "dividend_yield": null,
-  "payout_ratio": null
+  "dividend_yield": 0.015537601,
+  "payout_ratio": 0.26639998
  },
  "tamano": {
-  "market_cap": 221565608532.96,
-  "enterprise_value": null
+  "market_cap": 215621664768.0,
+  "enterprise_value": 263933673472.0
  },
  "precio": {
-  "actual": 129.72,
-  "low_52w": 92.19000244140625,
-  "high_52w": 134.3300018310547,
-  "beta": null
+  "actual": 126.24,
+  "low_52w": 92.19,
+  "high_52w": 134.39,
+  "beta": 1.353
  },
  "proximos": {
-  "earnings_date": null,
-  "ex_div_date": null
+  "earnings_date": "2027-02-01",
+  "ex_div_date": "2027-06-11"
  },
- "obtenido": "2026-12-16"
+ "obtenido": "2026-12-17"
 }

@@ -2,43 +2,43 @@
  "ticker": "AVGO",
  "yf_symbol": "AVGO",
  "meta": {
-  "nombre": null,
-  "sector": null,
-  "industria": null,
-  "pais": null,
+  "nombre": "Broadcom Inc.",
+  "sector": "Technology",
+  "industria": "Semiconductors",
+  "pais": "United States",
   "moneda": "USD",
   "exchange": "NMS"
  },
  "valuacion": {
-  "pe": null,
-  "forward_pe": null,
-  "pb": null,
-  "peg": null,
-  "ev_ebitda": null
+  "pe": 38.534187,
+  "forward_pe": 11.753489,
+  "pb": 15.323307,
+  "peg": 0.85,
+  "ev_ebitda": 27.43
  },
  "rentabilidad": {
-  "roe": null,
-  "roa": null,
-  "margen_operativo": null,
-  "margen_neto": null
+  "roe": 0.46925,
+  "roa": 0.18409,
+  "margen_operativo": 0.51745,
+  "margen_neto": 0.42679
  },
  "dividendos": {
-  "dividend_yield": null,
-  "payout_ratio": null
+  "dividend_yield": 0.0076296614,
+  "payout_ratio": 0.32439998
  },
  "tamano": {
-  "market_cap": 1670531771256.75,
-  "enterprise_value": null
+  "market_cap": 1721752879104.0,
+  "enterprise_value": 1752288722944.0
  },
  "precio": {
-  "actual": 349.95,
+  "actual": 360.68,
   "low_52w": 278.0,
   "high_52w": 495.0,
-  "beta": null
+  "beta": 1.503
  },
  "proximos": {
-  "earnings_date": null,
-  "ex_div_date": null
+  "earnings_date": "2027-03-03",
+  "ex_div_date": "2026-12-21"
  },
- "obtenido": "2026-12-16"
+ "obtenido": "2026-12-17"
 }
