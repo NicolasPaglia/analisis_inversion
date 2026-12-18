@@ -10,9 +10,9 @@
   "exchange": "PCX"
  },
  "valuacion": {
-  "pe": 13.546243,
+  "pe": 13.880525,
   "forward_pe": null,
-  "pb": 1.1821998,
+  "pb": 1.211373,
   "peg": null,
   "ev_ebitda": null
  },
@@ -23,7 +23,7 @@
   "margen_neto": null
  },
  "dividendos": {
-  "dividend_yield": 0.007861402,
+  "dividend_yield": 0.0078015,
   "payout_ratio": null
  },
  "tamano": {
@@ -31,7 +31,7 @@
   "enterprise_value": null
  },
  "precio": {
-  "actual": 258.54,
+  "actual": 264.92,
   "low_52w": 238.69,
   "high_52w": 305.18,
   "beta": null
@@ -40,5 +40,5 @@
   "earnings_date": null,
   "ex_div_date": null
  },
- "obtenido": "2026-12-17"
+ "obtenido": "2026-12-18"
 }
