@@ -12,7 +12,7 @@
  "valuacion": {
   "pe": 19.554928,
   "forward_pe": null,
-  "pb": 1.4085383,
+  "pb": null,
   "peg": null,
   "ev_ebitda": null
  },
@@ -23,7 +23,7 @@
   "margen_neto": null
  },
  "dividendos": {
-  "dividend_yield": 0.01123618,
+  "dividend_yield": 0.0141,
   "payout_ratio": null
  },
  "tamano": {
@@ -31,7 +31,7 @@
   "enterprise_value": null
  },
  "precio": {
-  "actual": 504.53,
+  "actual": 504.5299987792969,
   "low_52w": 450.44,
   "high_52w": 546.75,
   "beta": null
@@ -40,5 +40,5 @@
   "earnings_date": null,
   "ex_div_date": null
  },
- "obtenido": "2026-12-25"
+ "obtenido": "2026-12-26"
 }

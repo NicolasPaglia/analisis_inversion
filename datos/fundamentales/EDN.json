@@ -27,7 +27,7 @@
   "payout_ratio": 0.0
  },
  "tamano": {
-  "market_cap": 1158527713280.0,
+  "market_cap": null,
   "enterprise_value": 1755762655232.0
  },
  "precio": {
@@ -40,5 +40,5 @@
   "earnings_date": "2027-03-05",
   "ex_div_date": null
  },
- "obtenido": "2026-12-25"
+ "obtenido": "2026-12-26"
 }

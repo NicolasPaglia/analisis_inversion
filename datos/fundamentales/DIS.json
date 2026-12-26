@@ -13,7 +13,7 @@
   "pe": 24.204264,
   "forward_pe": 15.848574,
   "pb": 2.118527,
-  "peg": 0.61,
+  "peg": 0.63,
   "ev_ebitda": 12.46
  },
  "rentabilidad": {
@@ -33,12 +33,12 @@
  "precio": {
   "actual": 136.27,
   "low_52w": 92.19,
-  "high_52w": 136.635,
+  "high_52w": 136.64,
   "beta": 1.353
  },
  "proximos": {
   "earnings_date": "2027-02-01",
   "ex_div_date": "2027-06-11"
  },
- "obtenido": "2026-12-25"
+ "obtenido": "2026-12-26"
 }

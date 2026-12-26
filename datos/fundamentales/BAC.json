@@ -10,10 +10,10 @@
   "exchange": "NYQ"
  },
  "valuacion": {
-  "pe": 11.324582,
+  "pe": 11.406251,
   "forward_pe": 9.211482,
   "pb": 1.2087632,
-  "peg": 2.41,
+  "peg": 2.44,
   "ev_ebitda": null
  },
  "rentabilidad": {
@@ -40,5 +40,5 @@
   "earnings_date": "2027-01-15",
   "ex_div_date": "2026-12-04"
  },
- "obtenido": "2026-12-25"
+ "obtenido": "2026-12-26"
 }

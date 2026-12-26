@@ -13,7 +13,7 @@
   "pe": 20.484642,
   "forward_pe": 11.044844,
   "pb": 4.9397144,
-  "peg": 1.87,
+  "peg": 1.85,
   "ev_ebitda": 13.502
  },
  "rentabilidad": {
@@ -40,5 +40,5 @@
   "earnings_date": "2027-03-11",
   "ex_div_date": "2027-01-08"
  },
- "obtenido": "2026-12-25"
+ "obtenido": "2026-12-26"
 }

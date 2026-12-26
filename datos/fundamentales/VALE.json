@@ -11,9 +11,9 @@
  },
  "valuacion": {
   "pe": 60.6875,
-  "forward_pe": 5.96903,
+  "forward_pe": 5.44005,
   "pb": 1.0665214,
-  "peg": 3.01,
+  "peg": 2.98,
   "ev_ebitda": 1.858
  },
  "rentabilidad": {
@@ -40,5 +40,5 @@
   "earnings_date": "2027-02-11",
   "ex_div_date": "2026-08-13"
  },
- "obtenido": "2026-12-25"
+ "obtenido": "2026-12-26"
 }
