@@ -11,8 +11,8 @@
  },
  "valuacion": {
   "pe": null,
-  "forward_pe": -3983.5,
-  "pb": 0.53518283,
+  "forward_pe": -3972.5,
+  "pb": 0.533705,
   "peg": null,
   "ev_ebitda": null
  },
@@ -31,7 +31,7 @@
   "enterprise_value": null
  },
  "precio": {
-  "actual": 79.66999816894531,
+  "actual": 79.45,
   "low_52w": 76.43,
   "high_52w": 90.86,
   "beta": null
@@ -40,5 +40,5 @@
   "earnings_date": null,
   "ex_div_date": null
  },
- "obtenido": "2026-12-29"
+ "obtenido": "2026-12-30"
 }
