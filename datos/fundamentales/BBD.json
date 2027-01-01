@@ -13,7 +13,7 @@
   "pe": 5.4,
   "forward_pe": 5.2136974,
   "pb": 0.66195375,
-  "peg": 0.64,
+  "peg": 0.62,
   "ev_ebitda": null
  },
  "rentabilidad": {
@@ -23,7 +23,7 @@
   "margen_neto": 0.27267
  },
  "dividendos": {
-  "dividend_yield": 0.54623276,
+  "dividend_yield": 0.5477366,
   "payout_ratio": 0.5352
  },
  "tamano": {
@@ -40,5 +40,5 @@
   "earnings_date": "2027-02-04",
   "ex_div_date": "2026-12-30"
  },
- "obtenido": "2026-12-31"
+ "obtenido": "2027-01-01"
 }
