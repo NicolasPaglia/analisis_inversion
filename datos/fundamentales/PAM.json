@@ -11,7 +11,7 @@
  },
  "valuacion": {
   "pe": 5.7264004,
-  "forward_pe": 5.9228735,
+  "forward_pe": 6.0180387,
   "pb": 0.9375246,
   "peg": 0.2,
   "ev_ebitda": 5.808
@@ -40,5 +40,5 @@
   "earnings_date": "2027-02-24",
   "ex_div_date": "2011-01-11"
  },
- "obtenido": "2027-01-01"
+ "obtenido": "2027-01-02"
 }

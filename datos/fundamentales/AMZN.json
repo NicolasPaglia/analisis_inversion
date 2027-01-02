@@ -10,7 +10,7 @@
   "exchange": "NMS"
  },
  "valuacion": {
-  "pe": 21.810984,
+  "pe": 21.828617,
   "forward_pe": 24.701431,
   "pb": 4.7574744,
   "peg": 0.59,
@@ -40,5 +40,5 @@
   "earnings_date": "2027-02-04",
   "ex_div_date": null
  },
- "obtenido": "2027-01-01"
+ "obtenido": "2027-01-02"
 }

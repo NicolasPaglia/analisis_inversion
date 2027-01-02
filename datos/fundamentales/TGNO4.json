@@ -10,7 +10,7 @@
   "exchange": "BUE"
  },
  "valuacion": {
-  "pe": 6.041689,
+  "pe": 6.105907,
   "forward_pe": 79.30556,
   "pb": 0.9420552,
   "peg": 0.04,
@@ -40,5 +40,5 @@
   "earnings_date": null,
   "ex_div_date": "2026-08-12"
  },
- "obtenido": "2027-01-01"
+ "obtenido": "2027-01-02"
 }

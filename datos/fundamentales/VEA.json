@@ -31,7 +31,7 @@
   "enterprise_value": null
  },
  "precio": {
-  "actual": 65.31,
+  "actual": 65.30999755859375,
   "low_52w": 61.68,
   "high_52w": 74.04,
   "beta": null
@@ -40,5 +40,5 @@
   "earnings_date": null,
   "ex_div_date": null
  },
- "obtenido": "2027-01-01"
+ "obtenido": "2027-01-02"
 }
